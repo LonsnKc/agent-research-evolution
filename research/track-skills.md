@@ -1668,3 +1668,21 @@
 ### 剩余缺口
 
 - 11-26/27/28/29/30 批次筛查；OA 复核（重置后实测基线，182 轮重探 12 项）；S2 未取回项优先重取（仅 2611.15911 六腿均未取回；RouteBalance 带 title 复核）；2611.30932 表 2 残差 1 与「四检测器」映射歧义；ETUDE 作者仓；SB-181-12 迟取核对（目标 2026-12-01T05:09:08Z）；SkillEvaluator forks 残差累计 −23、复刻快照差机制未定位；OpenCode pushed_at 驱动（23:27:30Z、02:47:59Z、03:12:37Z、03:05:31Z 候选未证实）；`pick-ui-library` 回补复核；Gemini #587 结果；Windsurf v3.12.28；D-R10（43 轮批）仍为唯一真正丢失项；路由归档缺 7 节英文 "additions" 标题；SkillACE OpenAlex 收录待复查；2611.38132 技能轨复核；Claude/Codex skills 文档字节级 diff 补做；技能篇拆分提案（正本 539 行，超红线）。
+
+## 第 182 轮（2026-12-01 13:09）
+
+### 覆盖：all:skill 第 108 次闭合 15,310·57 轮批 D-S 0/11 暂持/SkillzBench effect 276·SkillACE 未收录定论·AAIF spec-mdx 404 定论/S1 35 轮 194·新登记 Skill-Venus/SB-181-12 迟取包装器自 175 轮以来首次成功
+
+- all:skill 第 108 次闭合 15,310 = 10,546 + 4,325 + 227 + 212（+43 全为迟到补录；SA 日桶实测：11-28 +13、11-29 +26、11-30 +4；SB「余 +17 恰等于 1126 批次规模」为推断、不采纳）；全量复核残差 2（2504.14128 消失原因未核实；2603.05565 为 v3 改名离集，非撤稿）。
+- 57 轮批非技能 26/26 落地；D-S 0/11 暂持（合计 192；SB「242」为算术错误，订正）；D-R10 仍为唯一真正丢失项；SA「正本 527 行无法复位」不成立（527 行为 181 整合时 skill-authoring-rounds.md 的行数，SA 量错了文件）；57 批 delta 表头「skill-authoring.md 400 行」为文件名误标，实指 rounds 篇（现 552 行），D-S 暂持理由本身成立。
+- SkillzBench effect 276 未变；链间差 502 仍为 canonical；`pick-ui-library` 仍 0 命中（连续第三轮）；`design-motion` 0 命中。
+- 宿主新版：Codex alpha.12（窗口内）、alpha.13（关窗后）；Claude 仍 v2.1.333、OpenCode 仍 v2.4.3、SkillEvaluator 仍 v1.3.0；Gemini 最新稳定 v0.72.0-preview.0、nightly v0.73.0-nightly.20261201；Claude/Codex/Cursor skills 文档可见正文全部逐字相同（SA 补做 181 轮欠账）；Cursor skills 文档仍不可信，改走 changelog 路线。
+- 四仓：SkillEvaluator stars 4,716、pushed_at 02:25:38Z（#951 合入驱动，差 2 秒）；llm-d stars 5,394、open 关窗值 194；AAIF stars 27,784、spec md5 未变；OpenCode stars 230,292–230,304、open 4,165、pushed_at 驱动连续第三轮未定位；AAIF stars 残差新出 −1；OpenCode 窗口合入 3 起，无新增技能机制合入；窗口技能 PR 仅 #67457。
+- S1 第三十五复核轮：1、2、4、194、30,626；新登记 2611.38132 Skill-Venus（技能检索核心论文）。
+- 2611.30932 表 2 残差 1 已用 HTML 全文重算确认（去重 3,427 对论文自称 3,428，属论文自身算术问题）；「四检测器」映射歧义仍悬而未决；ETUDE 作者仓连续第四轮未定位；Windsurf v3.12.28 连续第四轮未复现（现值 3.15.14）。
+- SkillACE OpenAlex 收录复查定论未收录（404）；AAIF spec-mdx 定论为 404 不存在（181 轮的 000 为瞬时失败，本项关闭）。
+- SB-181-12 迟取包装器 pid 29098 存活至目标时刻 2026-12-01T05:09:08Z——自 175 轮以来首次包装器成功；迟取 skill-total 15,310（与本轮主取一致）；SB-182-12 迟取包装器已布设（pid 8439，目标 2026-12-01T08:09:08Z）；180/181 迟取链 arXiv 日期错位根因已确认并修复。
+
+### 剩余缺口
+
+- 11-26/27/28/29/30 批次筛查；OA 复核（重置后实测基线，183 轮重探 12 项）；S2 未取回项优先重取（BaRP、2611.15911）；2611.30932 表 2 残差 1 与「四检测器」映射歧义；ETUDE 作者仓；SB-182-12 迟取核对（目标 2026-12-01T08:09:08Z）；SkillEvaluator forks 残差累计 −23、复刻快照差机制未定位；OpenCode pushed_at 驱动连续第三轮未定位；`pick-ui-library` 回补复核；Gemini #587 结果；Windsurf v3.12.28；D-R10（43 轮批）仍为唯一真正丢失项；2504.14128 消失原因；技能篇拆分提案（正本 552 行，超红线）；57 批 delta 表头文件名误标订正。

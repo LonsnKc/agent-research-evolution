@@ -1651,3 +1651,20 @@
 ### 剩余缺口
 
 - 11-26/27/28/29/30 批次筛查；OA 复核（重置后实测基线，181 轮重探 12 项）；S2 未取回项优先重取（SA 口径 7 项）；2611.30932 表 2 残差 1 与「四检测器」映射歧义；ETUDE 作者仓；SB-180-12 迟取核对（先核对自身派发时刻 2026-12-01T02:09:08Z 假设值）；SkillEvaluator forks 残差累计 −23、复刻快照差机制未定位；OpenCode pushed_at 23:27:30Z 驱动；`pick-ui-library` 回补复核；Gemini #586 结果；Windsurf v3.12.28；D-R10（43 轮批）仍为唯一真正丢失项；路由归档缺 7 节英文 "additions" 标题；arXiv 索引掉出三项（2509.10516 成因未定位）复核；Cursor changelog 路线取数复核；技能篇拆分提案（正本 527 行，超红线）；fill181.py 锚点块与包装器执行行改编前检查。
+
+## 第 181 轮（2026-12-01 10:09）
+
+### 覆盖：all:skill 第 107 次闭合 15,267·56 轮批 D-S 0/10 暂持/SkillzBench effect 276·Claude 文档删句/S1 34 轮 194/2509.10516 掉出纠正/SB-180-12 迟取包装器第 15 次死亡
+
+- all:skill 第 107 次闭合 15,267 = 10,546 + 4,325 + 227 + 169（+17 全为迟到补录）；S1 第三十四复核轮：1、2、4、194（+1，归属 2611.38571）、30,601（+17）。
+- 56 轮批非技能 22/22 落地；D-S 0/10 暂持（合计 181）；55 轮批复核：非技能 22/22 落地，D-S 0/8 暂持（合计 171）；D-R10 仍为唯一真正丢失项；skill-authoring-rounds.md L64 的 55 批评估误引 56 批 delta 文件，本轮以修正条目 S-181-11 纠正（0409、30 项）。
+- SkillzBench effect 277 → 276（design-motion 被移除）；链间差 502 仍为 canonical；`pick-ui-library` 回补仍未发生。
+- 宿主新版：Codex alpha.11、Gemini nightly v0.73.0-nightly.20261201、SkillEvaluator v1.3.0；Claude 仍 v2.1.333、OpenCode 仍 v2.4.3；Claude skills 文档删句（effort 章节一句）；Cursor skills 文档仍不可信，改走 changelog 路线（最新条目 Nov 6 "Voice Chat with Agents"）。
+- 四仓：SkillEvaluator stars 4,715、forks 533、open 43，pushed_at 02:25:38Z（#951 合入，差 2 秒）；llm-d stars 5,394；AAIF stars 27,783；OpenCode stars 230,272；OpenCode pushed_at 驱动三项未定位（23:27:30Z、02:47:59Z、03:12:37Z）；OpenCode 窗口合入 11 起，无新增技能机制合入。
+- 2611.30932 表 2 残差 1 仍在，「四检测器」映射歧义仍悬而未决；2509.10516 掉出纠正：仍在索引内，180 轮为切片假象；ETUDE 作者仓仍未定位（第三轮）；Windsurf v3.12.28 来源仍存疑。
+- SB-180-12 迟取：包装器第 15 次死亡（约 01:39Z 平台重启），手工补跑完成；SB-181-12 迟取包装器已布设（pid 29098，目标 2026-12-01T05:09:08Z，任务书 "13:09:08Z" 为 CST 误作 UTC 的笔误）；180 迟取链 arXiv 查询日期口径错位（未产出 11-26 批次文件），记入 182 轮改编检查清单；11-28 关窗后新增 13 篇、11-29 关窗后新增 4 篇，182 轮并入基线。
+- 过程问题：SA 腿发现 adapt182 方法债三项（late.sh 日查询未传 max_results 默认截断 10 条；OpenCode 切片窗口 B 区间残差未独立计算；analyze/parse 脚本 D179 变量名滞后）；SB 腿 180 轮四处改编 slip 本轮已逐一避免。
+
+### 剩余缺口
+
+- 11-26/27/28/29/30 批次筛查；OA 复核（重置后实测基线，182 轮重探 12 项）；S2 未取回项优先重取（仅 2611.15911 六腿均未取回；RouteBalance 带 title 复核）；2611.30932 表 2 残差 1 与「四检测器」映射歧义；ETUDE 作者仓；SB-181-12 迟取核对（目标 2026-12-01T05:09:08Z）；SkillEvaluator forks 残差累计 −23、复刻快照差机制未定位；OpenCode pushed_at 驱动（23:27:30Z、02:47:59Z、03:12:37Z、03:05:31Z 候选未证实）；`pick-ui-library` 回补复核；Gemini #587 结果；Windsurf v3.12.28；D-R10（43 轮批）仍为唯一真正丢失项；路由归档缺 7 节英文 "additions" 标题；SkillACE OpenAlex 收录待复查；2611.38132 技能轨复核；Claude/Codex skills 文档字节级 diff 补做；技能篇拆分提案（正本 539 行，超红线）。

@@ -1696,3 +1696,8 @@
 
 - 增量见 refined/20261211-0109/delta.md 对应条目与 research/20261211-0109/ 各轨报告。
 - 剩余缺口：见各轨报告末节（二手条目待一手复核：llm-d/Gemini调价/Ergo、Agents SDK alpha 官方页、Graphiti rc1 日期、Codex release 页直开等）。
+
+## 2026-12-11 第185轮（记忆）
+
+- 增量见 refined/20261211-0409/delta.md 对应条目与 research/20261211-0409/ 各轨报告。
+- 剩余缺口：见各轨报告末节。

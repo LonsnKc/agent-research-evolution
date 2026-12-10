@@ -1939,3 +1939,12 @@
 - 技能：Claude 技能可后台运行、frontmatter 64KB 上限；宿主授权语义分化；规范未更新；可用≠效用新证据。
 - 文件变更：技能 0.181.0 → 0.182.0，旧版快照 versions/v0.181.0/；四篇轮次文件各加一条，均超 400 行红线，拆分提案第十八次延期。
 - 剩余缺口：二手条目一手复核（llm-d、Gemini 调价、Ergo、Agents SDK alpha、Graphiti rc1 日期、Codex release 页）。
+
+## 第 185 轮（2026-12-11 04:09；版本 0.182.0 → 0.183.0）
+- 跨轨结论：窗口3小时四轨无新发布；价值在184二手升一手（Gemini/Ergo/tee、Agents SDK、OpenCode/Gemini consent）与补漏（alpha.5/6、vLLM/SGLang、Letta安全事件、EvoSkillQA）。
+- 路由：Argon 12-15自动改道Carbon；TTFT fallback实际成本为各腿之和。
+- Harness：alpha.6 max_turns默认无上限须显式设限；MCP TS SDK OTel落地但experimental。
+- 记忆：Graphiti rc1未转正式；删除派生三档均不覆盖自由文本派生。
+- 技能：触发修复率与整体通过率可反向，准入须replay门控；退役看lift不看调用量。
+- 文件变更：0.182.0→0.183.0，快照versions/v0.182.0/；四篇轮次各加4行超红线，拆分提案第十九次延期。
+- 剩余缺口：llm-d一手、Codex release页、Graphiti正式版、Agents SDK转正。

@@ -1966,3 +1966,12 @@
 - 技能：#65812定案；#2327已合并。
 - 文件变更：0.184.0→0.185.0，快照versions/v0.184.0/；拆分提案第二十一次延期。
 - 剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率。
+
+## 第 188 轮（2026-12-11 13:09；版本 0.185.0 → 0.186.0）
+- 跨轨结论：工具/技能目录面转运行时检索（LangChain ToolSearch）与name-only并行；成本账分层（Portkey倍率）与联合失败（FactorRoute）同为路由账本深化；记忆整包审计（MADE）补排序层。
+- 路由：窗口无新版；Portkey分层；FactorRoute。
+- Harness：LangChain 1.6.0补记；兼容补丁定案0.176.1；alpha未转正；CATCH。
+- 记忆：无新发布；Mem0日期一手裁决；MADE/E2Mem。
+- 技能：Codex两发无技能项；name-only无后续；规范零活动。
+- 文件变更：0.185.0→0.186.0，快照versions/v0.185.0/；拆分提案第二十二次延期。
+- 剩余缺口：Graphiti正式版与rc1日期、llm-d时间戳、Agents SDK转正、name-only命中率、SIGILL成因。

@@ -1987,3 +1987,6 @@
 
 ## 2026-12-12 第192轮小结（01:09，0.189.0→0.190.0）
 - 跨轨结论：窗口仅langchain-mistralai 1.2.1；控制/验证口径收敛（影子验证上线、过程哨兵、原始/状态分离、belief裁剪）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d日期、Agents SDK转正、name-only命中率。
+
+## 2026-12-12 第193轮小结（04:09，0.190.0→0.191.0）
+- 跨轨结论：窗口四轨无新发布；Portkey基线订正；控制口径收敛（程序级排序、配对反事实验编辑、记忆所有权、任务级技能授权）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、MCP官方原文、name-only命中率。

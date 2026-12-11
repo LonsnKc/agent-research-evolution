@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 193: no new release on any of the four tracks, the Portkey baseline is corrected, and control criteria converge on program-level ranking, paired counterfactual edit experiments, memory ownership and task-level skill authorization / 第 193 轮：四轨无新发布，Portkey 基线订正，控制口径收敛
+
+- Round 193 (2026-12-12 04:09, window 01:09 → 04:09; skill references 0.190.0 → 0.191.0). Cross-track: no new release on any of the four tracks in the window; the Portkey baseline was corrected to v2.36.0; control criteria converged (program-level ranking, paired counterfactual edit experiments, memory ownership, task-level skill authorization). Routing — no new release; Portkey correction; Tandem deep dive. Harness — no new release, Agents SDK has not reached general availability; ASSAY deep dive. Memory — Graphiti still 1.0.0rc1; RoMem deep dive. Skills — no new release from the five hosts; SkillMediator deep dive. Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d exact time, Agents SDK general availability, MCP official original text, name-only hit rate, split proposal.
+- 第 193 轮（2026-12-12 04:09，窗口 01:09 → 04:09；技能参考 0.190.0 → 0.191.0）。跨轨：窗口四轨无新发布；Portkey 基线订正为 v2.36.0；控制口径收敛（程序级排序、配对反事实验编辑、记忆所有权、任务级技能授权）。路由——无新版；Portkey 订正；Tandem 深挖。Harness——无新版，Agents SDK 未转正；ASSAY 深挖。记忆——Graphiti 仍 1.0.0rc1；RoMem 深挖。技能——五宿主无新版；SkillMediator 深挖。自验 8 通过 / 8 暂定。剩余缺口：Graphiti 正式版、llm-d 确切时刻、Agents SDK 转正、MCP 官方原文、name-only 命中率、拆分提案。
+
 ## 2026-12-12 — Round 192: only langchain-mistralai 1.2.1 in the window, and control/verification criteria converge on shadow validation, process sentinels, raw/state separation and belief pruning / 第 192 轮：窗口仅 langchain-mistralai 1.2.1，控制与验证口径收敛
 
 - Round 192 (2026-12-12 01:09, window 22:09 → 01:09; skill references 0.189.0 → 0.190.0). Cross-track: the only release in the window was langchain-mistralai 1.2.1; control/verification criteria converged (shadow validation rollout, process sentinels, raw/state separation, belief pruning). Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d date, Agents SDK general availability, name-only hit rate, split proposal.

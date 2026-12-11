@@ -1975,3 +1975,6 @@
 - 技能：Codex两发无技能项；name-only无后续；规范零活动。
 - 文件变更：0.185.0→0.186.0，快照versions/v0.185.0/；拆分提案第二十二次延期。
 - 剩余缺口：Graphiti正式版与rc1日期、llm-d时间戳、Agents SDK转正、name-only命中率、SIGILL成因。
+
+## 2026-12-11 第189轮小结（16:09，0.186.0→0.187.0）
+- 跨轨结论：窗口仅Codex 0.177.1；成本口径三线收敛（路由期望输出长度、harness进化成本同报、记忆写+读全账）；技能表示扩多模态。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti/llm-d日期、Agents SDK转正、name-only命中率。

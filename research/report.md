@@ -1984,3 +1984,6 @@
 
 ## 2026-12-11 第191轮小结（22:09，0.188.0→0.189.0）
 - 跨轨结论：窗口四轨无新发布；Graphiti rc1日期升一手；评估/控制口径收敛（停止状态判分、记忆控制三语义、description双刃、PD两段联合路由）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d日期、Agents SDK转正、name-only命中率。
+
+## 2026-12-12 第192轮小结（01:09，0.189.0→0.190.0）
+- 跨轨结论：窗口仅langchain-mistralai 1.2.1；控制/验证口径收敛（影子验证上线、过程哨兵、原始/状态分离、belief裁剪）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d日期、Agents SDK转正、name-only命中率。

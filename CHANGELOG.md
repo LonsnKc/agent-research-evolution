@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 192: only langchain-mistralai 1.2.1 in the window, and control/verification criteria converge on shadow validation, process sentinels, raw/state separation and belief pruning / 第 192 轮：窗口仅 langchain-mistralai 1.2.1，控制与验证口径收敛
+
+- Round 192 (2026-12-12 01:09, window 22:09 → 01:09; skill references 0.189.0 → 0.190.0). Cross-track: the only release in the window was langchain-mistralai 1.2.1; control/verification criteria converged (shadow validation rollout, process sentinels, raw/state separation, belief pruning). Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d date, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 192 轮（2026-12-12 01:09，窗口 22:09 → 01:09；技能参考 0.189.0 → 0.190.0）。跨轨：窗口仅 langchain-mistralai 1.2.1；控制与验证口径收敛（影子验证上线、过程哨兵、原始与状态分离、belief 裁剪）。自验 8 通过 / 8 暂定。剩余缺口：Graphiti 正式版、llm-d 日期、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-11 — Round 191: no new release on any of the four tracks, the Graphiti rc1 date is upgraded to a first-hand source, and evaluation/control criteria converge / 第 191 轮：四轨无新发布，Graphiti rc1 日期升一手来源，评估与控制口径收敛
 
 - Round 191 (2026-12-11 22:09, window 19:09 → 22:09; skill references 0.188.0 → 0.189.0). Cross-track: no new release on any of the four tracks in the window; the Graphiti rc1 date was upgraded to a first-hand source; evaluation/control criteria converged (stopping-state scoring, three memory-control semantics, the double-edged description, two-stage joint PD routing). Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d date, Agents SDK general availability, name-only hit rate, split proposal.

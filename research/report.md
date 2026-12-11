@@ -1981,3 +1981,6 @@
 
 ## 2026-12-11 第190轮小结（19:09，0.187.0→0.188.0）
 - 跨轨结论：窗口四轨无新发布；评估口径收敛（确定性判分+冻结快照、无技能三基线、实际成本记账、归因降级）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti/llm-d日期、Agents SDK转正、name-only命中率。
+
+## 2026-12-11 第191轮小结（22:09，0.188.0→0.189.0）
+- 跨轨结论：窗口四轨无新发布；Graphiti rc1日期升一手；评估/控制口径收敛（停止状态判分、记忆控制三语义、description双刃、PD两段联合路由）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d日期、Agents SDK转正、name-only命中率。

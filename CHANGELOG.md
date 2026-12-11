@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-11 — Round 191: no new release on any of the four tracks, the Graphiti rc1 date is upgraded to a first-hand source, and evaluation/control criteria converge / 第 191 轮：四轨无新发布，Graphiti rc1 日期升一手来源，评估与控制口径收敛
+
+- Round 191 (2026-12-11 22:09, window 19:09 → 22:09; skill references 0.188.0 → 0.189.0). Cross-track: no new release on any of the four tracks in the window; the Graphiti rc1 date was upgraded to a first-hand source; evaluation/control criteria converged (stopping-state scoring, three memory-control semantics, the double-edged description, two-stage joint PD routing). Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d date, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 191 轮（2026-12-11 22:09，窗口 19:09 → 22:09；技能参考 0.188.0 → 0.189.0）。跨轨：窗口四轨无新发布；Graphiti rc1 日期升一手来源；评估与控制口径收敛（停止状态判分、记忆控制三语义、description 双刃、PD 两段联合路由）。自验 8 通过 / 8 暂定。剩余缺口：Graphiti 正式版、llm-d 日期、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-11 — Round 190: no new release on any of the four tracks, and evaluation criteria converge on deterministic scoring, frozen snapshots, no-skill baselines, actual-cost accounting and attribution-based downgrading / 第 190 轮：四轨无新发布，评估口径收敛于确定性判分、冻结快照、无技能基线、实际成本记账与归因降级
 
 - Round 190 (2026-12-11 19:09, window 16:09 → 19:09; skill references 0.187.0 → 0.188.0). Cross-track: no new release on any of the four tracks in the window; evaluation criteria converged (deterministic scoring with frozen snapshots, three no-skill baselines, actual-cost accounting, attribution-based downgrading). Deep dives covered EvidenceQuest and skill optimization, with duplicate Relay/DEC-MEM entries corrected. Self-verification 7 pass / 9 provisional. Remaining gaps: Graphiti/llm-d dates, Agents SDK general availability, name-only hit rate, split proposal.

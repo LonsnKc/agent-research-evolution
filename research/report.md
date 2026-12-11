@@ -1978,3 +1978,6 @@
 
 ## 2026-12-11 第189轮小结（16:09，0.186.0→0.187.0）
 - 跨轨结论：窗口仅Codex 0.177.1；成本口径三线收敛（路由期望输出长度、harness进化成本同报、记忆写+读全账）；技能表示扩多模态。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti/llm-d日期、Agents SDK转正、name-only命中率。
+
+## 2026-12-11 第190轮小结（19:09，0.187.0→0.188.0）
+- 跨轨结论：窗口四轨无新发布；评估口径收敛（确定性判分+冻结快照、无技能三基线、实际成本记账、归因降级）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti/llm-d日期、Agents SDK转正、name-only命中率。

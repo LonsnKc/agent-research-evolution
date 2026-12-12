@@ -1762,3 +1762,6 @@
 
 ## 2026-12-12 第195轮（10:09）
 - Harness：langgraph 1.3.3/sdk 0.4.17，Gate Fails深挖。剩余缺口：Agents SDK转正。
+
+## 2026-12-12 第196轮（13:09）
+- Harness无新版+MFOTL；缺口Agents SDK转正。增量见refined/20261212-1309/delta.md。

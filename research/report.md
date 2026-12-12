@@ -1996,3 +1996,6 @@
 
 ## 2026-12-12 第195轮小结（10:09，0.192.0→0.193.0）
 - 跨轨结论：窗口三新版（LiteLLM rc3/langgraph双包/Codex 0.177.3无技能项）；口径收敛（路由含会话状态、守门失败语义一等项、检索后组装分层、description为选择面）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、name-only命中率。
+
+## 2026-12-12 第196轮小结（13:09，0.193.0→0.194.0）
+- 跨轨结论：窗口仅LiteLLM两发；口径收敛（选provider独立层、trace与守门共同设计、记忆同报成本前沿、技能来源贯穿执行点）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、name-only命中率。

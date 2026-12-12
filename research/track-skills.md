@@ -1755,3 +1755,6 @@
 
 ## 2026-12-12 第193轮（04:09）
 - 技能：五宿主无新版，SkillMediator深挖。剩余缺口：name-only命中率、宿主releases一手直达。
+
+## 2026-12-12 第194轮（07:09）
+- 技能：窗口无新版，Claude Code 2.1.346窗口外补记，KnotScryer深挖。剩余缺口：name-only命中率、宿主releases一手。

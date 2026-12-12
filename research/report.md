@@ -1990,3 +1990,6 @@
 
 ## 2026-12-12 第193轮小结（04:09，0.190.0→0.191.0）
 - 跨轨结论：窗口四轨无新发布；Portkey基线订正；控制口径收敛（程序级排序、配对反事实验编辑、记忆所有权、任务级技能授权）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、MCP官方原文、name-only命中率。
+
+## 2026-12-12 第194轮小结（07:09，0.191.0→0.192.0）
+- 跨轨结论：窗口仅langchain-anthropic 1.9.1；MCP正式版定案；口径收敛（级联报路径分布、编辑搜索报held-out、记忆数量/关系分测、技能组合审计）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、name-only命中率。

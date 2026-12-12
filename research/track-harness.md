@@ -1756,3 +1756,6 @@
 
 ## 2026-12-12 第193轮（04:09）
 - Harness：无新版，Agents SDK未转正，ASSAY深挖。剩余缺口：MCP官方原文直达、Agents SDK转正。
+
+## 2026-12-12 第194轮（07:09）
+- Harness：langchain-anthropic 1.9.1，MCP正式版定案，HarnessWorld深挖。剩余缺口：Agents SDK转正。

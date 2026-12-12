@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 194: only langchain-anthropic 1.9.1 in the window, the MCP formal release is settled, and criteria converge on cascade path-distribution reporting, held-out reporting for edit search, separate quantity/relation memory testing and skill-composition auditing / 第 194 轮：窗口仅 langchain-anthropic 1.9.1，MCP 正式版定案，口径收敛
+
+- Round 194 (2026-12-12 07:09, window 04:09 → 07:09; skill references 0.191.0 → 0.192.0). Cross-track: the only release in the window was langchain-anthropic 1.9.1; the MCP formal release was settled; criteria converged (cascade path-distribution reporting, held-out reporting for edit search, separate quantity/relation memory testing, skill-composition auditing). Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d exact time, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 194 轮（2026-12-12 07:09，窗口 04:09 → 07:09；技能参考 0.191.0 → 0.192.0）。跨轨：窗口仅 langchain-anthropic 1.9.1；MCP 正式版定案；口径收敛（级联报路径分布、编辑搜索报 held-out、记忆数量与关系分测、技能组合审计）。自验 8 通过 / 8 暂定。剩余缺口：Graphiti 正式版、llm-d 确切时刻、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-12 — Round 193: no new release on any of the four tracks, the Portkey baseline is corrected, and control criteria converge on program-level ranking, paired counterfactual edit experiments, memory ownership and task-level skill authorization / 第 193 轮：四轨无新发布，Portkey 基线订正，控制口径收敛
 
 - Round 193 (2026-12-12 04:09, window 01:09 → 04:09; skill references 0.190.0 → 0.191.0). Cross-track: no new release on any of the four tracks in the window; the Portkey baseline was corrected to v2.36.0; control criteria converged (program-level ranking, paired counterfactual edit experiments, memory ownership, task-level skill authorization). Routing — no new release; Portkey correction; Tandem deep dive. Harness — no new release, Agents SDK has not reached general availability; ASSAY deep dive. Memory — Graphiti still 1.0.0rc1; RoMem deep dive. Skills — no new release from the five hosts; SkillMediator deep dive. Self-verification 8 pass / 8 provisional. Remaining gaps: Graphiti formal release, llm-d exact time, Agents SDK general availability, MCP official original text, name-only hit rate, split proposal.

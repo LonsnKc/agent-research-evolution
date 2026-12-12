@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 199: no new stable release on any of the four tracks, and criteria converge on non-monotonic cascade thresholds, an effect ledger for hints, running a rule baseline before conflict scoring and relevance not implying invocation / 第 199 轮：四轨无新稳定发布，口径收敛
+
+- Round 199 (2026-12-12 22:09, window 19:09 → 22:09; skill references 0.196.0 → 0.197.0). Cross-track: no new stable release on any of the four tracks; criteria converged (non-monotonic cascade thresholds, an effect ledger for hints, running a rule baseline before conflict scoring, relevance does not imply invocation). Routing — no new release; AutoMix cascade. Harness — no new release; EvoHint. Memory — no new release; conflict-score audit. Skills — no new release; SelSkill invoke/skip. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 199 轮（2026-12-12 22:09，窗口 19:09 → 22:09；技能参考 0.196.0 → 0.197.0）。跨轨：四轨无新稳定发布；口径收敛（级联阈值非单调、提示建效果台账、冲突分先跑规则基线、相关不等于该调用）。路由——无新版；AutoMix 级联。Harness——无新版；EvoHint。记忆——无新版；冲突分审计。技能——无新版；SelSkill 调用/跳过。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-12 — Round 198: no new release on any of the four tracks, and criteria converge on defining the cascade objective first, replayable trace annotation, conflict abstention as a first-class outcome and same-layer alignment of the exposure surface / 第 198 轮：四轨无新发布，口径收敛
 
 - Round 198 (2026-12-12 19:09, window 16:09 → 19:09; skill references 0.195.0 → 0.196.0). Cross-track: no new release on any of the four tracks; criteria converged (defining the cascade objective first, replayable trace annotation, conflict abstention as a first-class outcome, same-layer alignment of the exposure surface). Routing — no new release; speculative cascade. Harness — no new release; AgenTracer. Memory — no new release; deterministic conflict adjudication. Skills — no new release; exposure-surface ablation. Self-verification 3 pass / 13 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

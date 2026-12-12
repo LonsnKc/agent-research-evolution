@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-13 — Round 201: no new stable release on any of the four tracks, Codex alpha prerelease shells noted, and four paper deep dives / 第 201 轮：四轨无新稳定发布，Codex alpha 预发布空壳，四论文深挖
+
+- Round 201 (2026-12-13 04:09, window 01:09 → 04:09; skill references 0.198.0 → 0.199.0). Cross-track: no new stable release on any of the four tracks; Codex alpha.4/alpha.5 prerelease shells noted, and four paper deep dives (HW-Router, crash-recovery state, MemRx, gwSkills; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 201 轮（2026-12-13 04:09，窗口 01:09 → 04:09；技能参考 0.198.0 → 0.199.0）。跨轨：四轨无新稳定发布；Codex alpha.4/alpha.5 预发布空壳，四论文深挖（HW-Router／崩溃恢复状态／MemRx／gwSkills，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-13 — Round 200: no new stable release on any of the four tracks, OpenRouter raised to a primary source, and four paper deep dives / 第 200 轮：四轨无新稳定发布，OpenRouter 升一手，四论文深挖
 
 - Round 200 (2026-12-13 01:09, window 22:09 → 01:09; skill references 0.197.0 → 0.198.0). Cross-track: no new stable release on any of the four tracks; OpenRouter raised to a primary source, a Codex alpha.4 prerelease noted, and four paper deep dives (HyDRA, recovery causality, preference applicability, Gavel; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

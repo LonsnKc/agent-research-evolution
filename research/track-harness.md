@@ -1777,3 +1777,6 @@
 
 ## 2026-12-13 01:09 第200轮
 - 窗口无新稳定发布；深挖论文1篇（见refined/20261213-0109/delta.md）；剩余缺口：Agents SDK转正。
+
+## 2026-12-13 04:09 第201轮
+- Harness：窗口无新稳定发布+论文深挖1篇（见refined/20261213-0409/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、Letta Code 0.34.99。

@@ -1765,3 +1765,6 @@
 
 ## 2026-12-12 第196轮（13:09）
 - Harness无新版+MFOTL；缺口Agents SDK转正。增量见refined/20261212-1309/delta.md。
+
+## 2026-12-12 第197轮（16:09）
+- Harness无新版+AgentDoG2；缺口Agents SDK转正。增量见refined/20261212-1609/delta.md。

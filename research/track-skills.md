@@ -1764,3 +1764,6 @@
 
 ## 2026-12-12 第196轮（13:09）
 - 技能无新版+TrustProbe；缺口name-only命中率。增量见refined/20261212-1309/delta.md。
+
+## 2026-12-12 第197轮（16:09）
+- 技能无新版+SkillRouter；缺口name-only命中率。增量见refined/20261212-1609/delta.md。

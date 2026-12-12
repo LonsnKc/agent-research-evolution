@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 197: no new release on any of the four tracks, the llm-d time is settled, and criteria converge on consistency-signal diversity, layered gate triage, retiring stale entries and a router index that consumes body text / 第 197 轮：四轨无新发布，llm-d 时刻定版，口径收敛
+
+- Round 197 (2026-12-12 16:09, window 13:09 → 16:09; skill references 0.194.0 → 0.195.0). Cross-track: no new release on any of the four tracks, the llm-d time is settled; criteria converged (consistency-signal diversity, layered gate triage, retiring stale entries, router index consuming body text). Routing — no new release, llm-d time settled; MoT cascade. Harness — no new release; AgentDoG2. Memory — no new release; stale facts. Skills — no new release; SkillRouter. Self-verification 5 pass / 11 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 197 轮（2026-12-12 16:09，窗口 13:09 → 16:09；技能参考 0.194.0 → 0.195.0）。跨轨：四轨无新发布，llm-d 时刻定版；口径收敛（一致性信号多样性、守门分层分诊、过时条目退役、路由器索引吃正文）。路由——无新版、llm-d 时刻定版；MoT 级联。Harness——无新版；AgentDoG2。记忆——无新版；过时事实。技能——无新版；SkillRouter。自验 5 通过 / 11 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-12 — Round 196: only two LiteLLM releases in the window, and criteria converge on provider selection as an independent layer, co-designing traces with gates, reporting the memory cost frontier alongside results and skill provenance carried through to the execution point / 第 196 轮：窗口仅 LiteLLM 两发，口径收敛
 
 - Round 196 (2026-12-12 13:09, window 10:09 → 13:09; skill references 0.193.0 → 0.194.0). Cross-track: only two LiteLLM releases in the window; criteria converged (provider selection as an independent layer, co-designing traces with gates, reporting the memory cost frontier alongside results, skill provenance carried through to the execution point). Routing — two LiteLLM releases; provider selection. Harness — no new release; MFOTL. Memory — no new release; PRISM. Skills — no new release; TrustProbe. Self-verification 7 pass / 9 provisional. Remaining gaps: Graphiti formal release, llm-d exact time, Agents SDK general availability, name-only hit rate, split proposal.

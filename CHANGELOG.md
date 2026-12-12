@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-13 — Round 200: no new stable release on any of the four tracks, OpenRouter raised to a primary source, and four paper deep dives / 第 200 轮：四轨无新稳定发布，OpenRouter 升一手，四论文深挖
+
+- Round 200 (2026-12-13 01:09, window 22:09 → 01:09; skill references 0.197.0 → 0.198.0). Cross-track: no new stable release on any of the four tracks; OpenRouter raised to a primary source, a Codex alpha.4 prerelease noted, and four paper deep dives (HyDRA, recovery causality, preference applicability, Gavel; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 200 轮（2026-12-13 01:09，窗口 22:09 → 01:09；技能参考 0.197.0 → 0.198.0）。跨轨：四轨无新稳定发布；OpenRouter 升一手，Codex alpha.4 预发布，四论文深挖（HyDRA／恢复因果／偏好适用性／Gavel，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-12 — Round 199: no new stable release on any of the four tracks, and criteria converge on non-monotonic cascade thresholds, an effect ledger for hints, running a rule baseline before conflict scoring and relevance not implying invocation / 第 199 轮：四轨无新稳定发布，口径收敛
 
 - Round 199 (2026-12-12 22:09, window 19:09 → 22:09; skill references 0.196.0 → 0.197.0). Cross-track: no new stable release on any of the four tracks; criteria converged (non-monotonic cascade thresholds, an effect ledger for hints, running a rule baseline before conflict scoring, relevance does not imply invocation). Routing — no new release; AutoMix cascade. Harness — no new release; EvoHint. Memory — no new release; conflict-score audit. Skills — no new release; SelSkill invoke/skip. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

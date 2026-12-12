@@ -2002,3 +2002,6 @@
 
 ## 2026-12-12 第197轮小结（16:09，0.194.0→0.195.0）
 - 跨轨结论：窗口四轨无新发布，llm-d时刻定版；口径收敛（一致性信号多样性、守门分层分诊、过时条目退役、路由器索引吃正文）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率。
+
+## 2026-12-12 第198轮小结（19:09，0.195.0→0.196.0）
+- 跨轨结论：窗口四轨无新发布；口径收敛（级联形态先定目标、trace可重放标注、冲突弃权一等、暴露面同层对齐）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、Letta Code 0.34.99发布。

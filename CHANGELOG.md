@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-12 — Round 198: no new release on any of the four tracks, and criteria converge on defining the cascade objective first, replayable trace annotation, conflict abstention as a first-class outcome and same-layer alignment of the exposure surface / 第 198 轮：四轨无新发布，口径收敛
+
+- Round 198 (2026-12-12 19:09, window 16:09 → 19:09; skill references 0.195.0 → 0.196.0). Cross-track: no new release on any of the four tracks; criteria converged (defining the cascade objective first, replayable trace annotation, conflict abstention as a first-class outcome, same-layer alignment of the exposure surface). Routing — no new release; speculative cascade. Harness — no new release; AgenTracer. Memory — no new release; deterministic conflict adjudication. Skills — no new release; exposure-surface ablation. Self-verification 3 pass / 13 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 198 轮（2026-12-12 19:09，窗口 16:09 → 19:09；技能参考 0.195.0 → 0.196.0）。跨轨：四轨无新发布；口径收敛（级联形态先定目标、trace 可重放标注、冲突弃权一等、暴露面同层对齐）。路由——无新版；投机级联。Harness——无新版；AgenTracer。记忆——无新版；确定性冲突裁决。技能——无新版；暴露面消融。自验 3 通过 / 13 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-12 — Round 197: no new release on any of the four tracks, the llm-d time is settled, and criteria converge on consistency-signal diversity, layered gate triage, retiring stale entries and a router index that consumes body text / 第 197 轮：四轨无新发布，llm-d 时刻定版，口径收敛
 
 - Round 197 (2026-12-12 16:09, window 13:09 → 16:09; skill references 0.194.0 → 0.195.0). Cross-track: no new release on any of the four tracks, the llm-d time is settled; criteria converged (consistency-signal diversity, layered gate triage, retiring stale entries, router index consuming body text). Routing — no new release, llm-d time settled; MoT cascade. Harness — no new release; AgentDoG2. Memory — no new release; stale facts. Skills — no new release; SkillRouter. Self-verification 5 pass / 11 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

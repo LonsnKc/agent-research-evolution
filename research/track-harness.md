@@ -1759,3 +1759,6 @@
 
 ## 2026-12-12 第194轮（07:09）
 - Harness：langchain-anthropic 1.9.1，MCP正式版定案，HarnessWorld深挖。剩余缺口：Agents SDK转正。
+
+## 2026-12-12 第195轮（10:09）
+- Harness：langgraph 1.3.3/sdk 0.4.17，Gate Fails深挖。剩余缺口：Agents SDK转正。

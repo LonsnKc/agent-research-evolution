@@ -1993,3 +1993,6 @@
 
 ## 2026-12-12 第194轮小结（07:09，0.191.0→0.192.0）
 - 跨轨结论：窗口仅langchain-anthropic 1.9.1；MCP正式版定案；口径收敛（级联报路径分布、编辑搜索报held-out、记忆数量/关系分测、技能组合审计）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、name-only命中率。
+
+## 2026-12-12 第195轮小结（10:09，0.192.0→0.193.0）
+- 跨轨结论：窗口三新版（LiteLLM rc3/langgraph双包/Codex 0.177.3无技能项）；口径收敛（路由含会话状态、守门失败语义一等项、检索后组装分层、description为选择面）。文件变更：四篇轮次文件各+4条、VERSION/STATE/CHANGELOG/PRACTICAL/track台账更新。剩余缺口：Graphiti正式版、llm-d确切时刻、Agents SDK转正、name-only命中率。

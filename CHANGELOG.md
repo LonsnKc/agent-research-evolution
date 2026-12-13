@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-13 — Round 204: the only new stable release in the window was LiteLLM three-line patches, and four paper deep dives / 第 204 轮：窗口唯一新稳定发布 LiteLLM 三线补丁，四论文深挖
+
+- Round 204 (2026-12-13 13:09, window 10:09 → 13:09; skill references 0.201.0 → 0.202.0). Cross-track: the only new stable release in the window was LiteLLM three-line patches, nothing else new; four paper deep dives (CarbonRouter, HarnessFix, FadeMem, Skill-Use; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, Codex official text, split proposal.
+- 第 204 轮（2026-12-13 13:09，窗口 10:09 → 13:09；技能参考 0.201.0 → 0.202.0）。跨轨：窗口唯一新稳定发布 LiteLLM 三线补丁，其余无新发布；四论文深挖（CarbonRouter／HarnessFix／FadeMem／Skill-Use，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、Codex 官方正文、拆分提案。
+
 ## 2026-12-13 — Round 203: no new stable release on any of the four tracks, Codex 0.177.4 raised to a primary source, and four paper deep dives / 第 203 轮：四轨无新稳定发布，Codex 0.177.4 升一手确认，四论文深挖
 
 - Round 203 (2026-12-13 10:09, window 07:09 → 10:09; skill references 0.200.0 → 0.201.0). Cross-track: no new stable release on any of the four tracks; Codex 0.177.4 raised to a primary source, and four paper deep dives (PressureCache, checkpoint rollback, conflict surfacing, skill scaling laws; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, Codex official text, split proposal.

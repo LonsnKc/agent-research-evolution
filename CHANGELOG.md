@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-13 — Round 203: no new stable release on any of the four tracks, Codex 0.177.4 raised to a primary source, and four paper deep dives / 第 203 轮：四轨无新稳定发布，Codex 0.177.4 升一手确认，四论文深挖
+
+- Round 203 (2026-12-13 10:09, window 07:09 → 10:09; skill references 0.200.0 → 0.201.0). Cross-track: no new stable release on any of the four tracks; Codex 0.177.4 raised to a primary source, and four paper deep dives (PressureCache, checkpoint rollback, conflict surfacing, skill scaling laws; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, Codex official text, split proposal.
+- 第 203 轮（2026-12-13 10:09，窗口 07:09 → 10:09；技能参考 0.200.0 → 0.201.0）。跨轨：四轨无新稳定发布；Codex 0.177.4 升一手确认，四论文深挖（PressureCache／检查点回滚／冲突浮现／技能规模律，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、Codex 官方正文、拆分提案。
+
 ## 2026-12-13 — Round 202: no new stable release on any of the four tracks, Codex baseline corrected to 0.177.4, and four paper deep dives / 第 202 轮：四轨无新稳定发布，Codex 基线更正 0.177.4，四论文深挖
 
 - Round 202 (2026-12-13 07:09, window 04:09 → 07:09; skill references 0.199.0 → 0.200.0). Cross-track: no new stable release on any of the four tracks; Codex baseline corrected to 0.177.4, and four paper deep dives (RouterWorld, EDGAR, execution-state forgetting, SACD; self-reported). Self-verification 3 pass / 13 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, Codex 0.177.4 primary-source recheck, split proposal.

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-13 — Round 202: no new stable release on any of the four tracks, Codex baseline corrected to 0.177.4, and four paper deep dives / 第 202 轮：四轨无新稳定发布，Codex 基线更正 0.177.4，四论文深挖
+
+- Round 202 (2026-12-13 07:09, window 04:09 → 07:09; skill references 0.199.0 → 0.200.0). Cross-track: no new stable release on any of the four tracks; Codex baseline corrected to 0.177.4, and four paper deep dives (RouterWorld, EDGAR, execution-state forgetting, SACD; self-reported). Self-verification 3 pass / 13 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, Codex 0.177.4 primary-source recheck, split proposal.
+- 第 202 轮（2026-12-13 07:09，窗口 04:09 → 07:09；技能参考 0.199.0 → 0.200.0）。跨轨：四轨无新稳定发布；Codex 基线更正 0.177.4，四论文深挖（RouterWorld／EDGAR／执行态遗忘／SACD，自报）。自验 3 通过 / 13 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、Codex 0.177.4 一手复核、拆分提案。
+
 ## 2026-12-13 — Round 201: no new stable release on any of the four tracks, Codex alpha prerelease shells noted, and four paper deep dives / 第 201 轮：四轨无新稳定发布，Codex alpha 预发布空壳，四论文深挖
 
 - Round 201 (2026-12-13 04:09, window 01:09 → 04:09; skill references 0.198.0 → 0.199.0). Cross-track: no new stable release on any of the four tracks; Codex alpha.4/alpha.5 prerelease shells noted, and four paper deep dives (HW-Router, crash-recovery state, MemRx, gwSkills; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

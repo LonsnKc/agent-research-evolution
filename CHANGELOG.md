@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-14 — Round 208: no new stable release on any of the four tracks, and four paper deep dives / 第 208 轮：四轨无新稳定发布，四论文深挖
+
+- Round 208 (2026-12-14 01:09, window 22:09 → 01:09; skill references 0.205.0 → 0.206.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (HarnessWeaver/A²E/Agent-Native Memory/Demystifying Agent Skills; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 208 轮（2026-12-14 01:09，窗口 22:09 → 01:09；技能参考 0.205.0 → 0.206.0）。跨轨：四轨无新稳定发布；四论文深挖（HarnessWeaver／A²E／Agent-Native Memory／Demystifying Agent Skills，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-13 — Round 207: no new stable release on any of the four tracks, and four paper deep dives / 第 207 轮：四轨无新稳定发布，四论文深挖
 
 - Round 207 (2026-12-13 22:09, window 19:09 → 22:09; skill references 0.204.0 → 0.205.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (BABR, TraceAssist, B-MEM side notes, Zep side notes; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

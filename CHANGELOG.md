@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-14 — Round 209: no new stable release on any of the four tracks, mirix pinned at 0.1.7, and four paper deep dives / 第 209 轮：四轨无新稳定发布，mirix 定版 0.1.7，四论文深挖
+
+- Round 209 (2026-12-14 04:09, window 01:09 → 04:09; skill references 0.206.0 → 0.207.0). Cross-track: no new stable release on any of the four tracks, mirix pinned at 0.1.7; four paper deep dives (SCX Router, state validation, GAM, AgentSkillOS; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, LiteLLM dev exact timestamp, split proposal.
+- 第 209 轮（2026-12-14 04:09，窗口 01:09 → 04:09；技能参考 0.206.0 → 0.207.0）。跨轨：四轨无新稳定发布，mirix 定版 0.1.7；四论文深挖（SCX Router／状态校验／GAM／AgentSkillOS，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、LiteLLM dev 精确时刻、拆分提案。
+
 ## 2026-12-14 — Round 208: no new stable release on any of the four tracks, and four paper deep dives / 第 208 轮：四轨无新稳定发布，四论文深挖
 
 - Round 208 (2026-12-14 01:09, window 22:09 → 01:09; skill references 0.205.0 → 0.206.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (HarnessWeaver/A²E/Agent-Native Memory/Demystifying Agent Skills; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

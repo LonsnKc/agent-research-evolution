@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-14 — Round 210: no new stable release on any of the four tracks, LiteLLM dev2 timestamp pinned, and four paper deep dives / 第 210 轮：四轨无新稳定发布，LiteLLM dev2 时刻定版，四论文深挖
+
+- Round 210 (2026-12-14 07:09, window 04:09 → 07:09; skill references 0.207.0 → 0.208.0). Cross-track: no new stable release on any of the four tracks (harbor dev / vllm-cpu-nightly were in-window dev builds), LiteLLM dev2 timestamp pinned outside the window; four paper deep dives (layout-complexity negative result, Tokens Go, LEDGER, SkillWeaver; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 210 轮（2026-12-14 07:09，窗口 04:09 → 07:09；技能参考 0.207.0 → 0.208.0）。跨轨：四轨无新稳定发布（harbor dev／vllm-cpu-nightly 为窗口内 dev），LiteLLM dev2 时刻定版窗口外；四论文深挖（版面复杂度负结果／Tokens Go／LEDGER／SkillWeaver，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-14 — Round 209: no new stable release on any of the four tracks, mirix pinned at 0.1.7, and four paper deep dives / 第 209 轮：四轨无新稳定发布，mirix 定版 0.1.7，四论文深挖
 
 - Round 209 (2026-12-14 04:09, window 01:09 → 04:09; skill references 0.206.0 → 0.207.0). Cross-track: no new stable release on any of the four tracks, mirix pinned at 0.1.7; four paper deep dives (SCX Router, state validation, GAM, AgentSkillOS; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, LiteLLM dev exact timestamp, split proposal.

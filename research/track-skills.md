@@ -1809,3 +1809,6 @@
 
 ## 2026-12-15 01:09 第216轮（技能）
 - 窗口14:09–17:09Z无新稳定发布；深挖见refined/20261215-0109/delta.md对应条目。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、Letta Code 0.34.99、拆分提案。
+
+## 2026-12-15 04:09 第217轮（技能）
+- 窗口17:09–20:09Z无新稳定发布（Letta Code 0.34.99窗后发布、Claude Code 2.1.347窗前补记）；深挖见refined/20261215-0409/delta.md对应条目。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

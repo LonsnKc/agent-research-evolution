@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-14 — Round 213: no new stable release on any of the four tracks, and four paper deep dives / 第 213 轮：四轨无新稳定发布，四论文深挖
+
+- Round 213 (2026-12-14 16:09, window 13:09 → 16:09; skill references 0.210.0 → 0.211.0). Cross-track: no new stable release on any of the four tracks (CrewAI had only a dev build in-window); four paper deep dives (workload-budget routing, harness cost tax, schema-content joint maintenance, skill dependency-graph retrieval; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.
+- 第 213 轮（2026-12-14 16:09，窗口 13:09 → 16:09；技能参考 0.210.0 → 0.211.0）。跨轨：四轨无新稳定发布（CrewAI 窗口内仅 dev）；四论文深挖（工作负载预算路由／harness 成本税／模式内容联合维护／技能依赖图检索，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、Letta Code 0.34.99 发布、拆分提案。
+
 ## 2026-12-14 — Round 212: no new stable release on any of the four tracks, and four paper deep dives / 第 212 轮：四轨无新稳定发布，四论文深挖
 
 - Round 212 (2026-12-14 13:09, window 10:09 → 13:09; skill references 0.209.0 → 0.210.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (dual-pool token-budget routing, RSIGames evidence boundary, EnMem, SkillsMetric; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, Letta Code 0.34.99 release, split proposal.

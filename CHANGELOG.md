@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-15 — Round 220: LiteLLM 1.113.5 and Letta Code 0.34.100 in-window, langchain 1.7.0 correction, and four paper deep dives / 第 220 轮：LiteLLM 1.113.5 与 Letta Code 0.34.100 入窗，langchain 1.7.0 订正，四论文深挖
+
+- Round 220 (2026-12-15 13:09, window 10:09 → 13:09; skill references 0.217.0 → 0.218.0). Cross-track: LiteLLM 1.113.5 and Letta Code 0.34.100 in-window, langchain 1.7.0 correction; four paper deep dives (MoER, AnyTool-Agent, Beyond Recall, Tool-Prune; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 220 轮（2026-12-15 13:09，窗口 10:09 → 13:09；技能参考 0.217.0 → 0.218.0）。跨轨：LiteLLM 1.113.5 与 Letta Code 0.34.100 入窗，langchain 1.7.0 订正；四论文深挖（MoER／AnyTool-Agent／Beyond Recall／Tool-Prune，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-15 — Round 219: no new stable release on any of the four tracks, and four paper deep dives / 第 219 轮：四轨无新稳定版，四论文深挖
 
 - Round 219 (2026-12-15 10:09, window 07:09 → 10:09; skill references 0.216.0 → 0.217.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (Premix recovery-point pricing, judge gating, GPM assertable projection, S-Code shared admission; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

@@ -2068,3 +2068,6 @@
 
 ## 第219轮小结 2026-12-15 10:09
 - 跨轨：窗口四轨无新稳定版；四论文深挖（Premix恢复点定价/judge门控/GPM可断言投影/S-Code共享准入，自报）。版本0.216.0→0.217.0。自验4通过/12暂定（执行者自验）。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。
+
+## 第220轮小结（2026-12-15 13:09，版本0.217.0→0.218.0）
+- 窗口02:09–05:09Z：LiteLLM1.113.5与Letta Code0.34.100入窗，langchain1.7.0订正；四论文深挖（MoER/AnyTool-Agent/Beyond Recall/Tool-Prune）自报；16条增量，自验4通过/12暂定。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

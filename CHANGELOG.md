@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-16 — Round 225: langgraph-cli 0.5.2 and Agent Framework 1.28.0 (GitHub) in-window, OpenRouter new listing, and four paper deep dives / 第 225 轮：langgraph-cli 0.5.2 与 Agent Framework 1.28.0（GitHub）入窗、OpenRouter 新上架，四论文深挖
+
+- Round 225 (2026-12-16 04:09, window 01:09 → 04:09; skill references 0.222.0 → 0.223.0). Cross-track: langgraph-cli 0.5.2 and Microsoft Agent Framework python-1.28.0 (GitHub release, PyPI not yet synced) in-window, OpenRouter one new listing, no other new stable release; four paper deep dives (RIVET, Playground Platform, WorldMemArena, AeroPilot; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, Agent Framework PyPI sync, name-only hit rate, split proposal.
+- 第 225 轮（2026-12-16 04:09，窗口 01:09 → 04:09；技能参考 0.222.0 → 0.223.0）。跨轨：langgraph-cli 0.5.2 与 Microsoft Agent Framework python-1.28.0（GitHub 已发、PyPI 未同步）入窗，OpenRouter 新上架 1 个，其余无新稳定版；四论文深挖（RIVET／Playground Platform／WorldMemArena／AeroPilot，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、Agent Framework PyPI 同步、name-only 命中率、拆分提案。
+
 ## 2026-12-16 — Round 224: no new stable release on any of the four tracks, and four paper deep dives / 第 224 轮：四轨无新稳定发布，四论文深挖
 
 - Round 224 (2026-12-16 01:09, window 22:09 → 01:09; skill references 0.221.0 → 0.222.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (RouterWise, MSK-CRAFT, ActionRAG, AS1Bench; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

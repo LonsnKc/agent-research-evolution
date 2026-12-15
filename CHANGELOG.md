@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-15 — Round 221: no new stable release on any of the four tracks, and four paper deep dives / 第 221 轮：四轨无新稳定版，四论文深挖
+
+- Round 221 (2026-12-15 16:09, window 13:09 → 16:09; skill references 0.218.0 → 0.219.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (PBShareRouter, TraceGate, DISCERN, SAGE; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 221 轮（2026-12-15 16:09，窗口 13:09 → 16:09；技能参考 0.218.0 → 0.219.0）。跨轨：四轨无新稳定版；四论文深挖（PBShareRouter／TraceGate／DISCERN／SAGE，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-15 — Round 220: LiteLLM 1.113.5 and Letta Code 0.34.100 in-window, langchain 1.7.0 correction, and four paper deep dives / 第 220 轮：LiteLLM 1.113.5 与 Letta Code 0.34.100 入窗，langchain 1.7.0 订正，四论文深挖
 
 - Round 220 (2026-12-15 13:09, window 10:09 → 13:09; skill references 0.217.0 → 0.218.0). Cross-track: LiteLLM 1.113.5 and Letta Code 0.34.100 in-window, langchain 1.7.0 correction; four paper deep dives (MoER, AnyTool-Agent, Beyond Recall, Tool-Prune; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

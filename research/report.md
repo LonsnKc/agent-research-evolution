@@ -2071,3 +2071,6 @@
 
 ## 第220轮小结（2026-12-15 13:09，版本0.217.0→0.218.0）
 - 窗口02:09–05:09Z：LiteLLM1.113.5与Letta Code0.34.100入窗，langchain1.7.0订正；四论文深挖（MoER/AnyTool-Agent/Beyond Recall/Tool-Prune）自报；16条增量，自验4通过/12暂定。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。
+
+## 第221轮小结（2026-12-15 16:09，版本0.218.0→0.219.0）
+- 窗口05:09–08:09Z：四轨无新稳定版；四论文深挖（PBShareRouter/TraceGate/DISCERN/SAGE）自报；16条增量，自验4通过/12暂定。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

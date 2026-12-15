@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-15 — Round 218: Letta Code 0.34.99 the only new release in the window, and four paper deep dives / 第 218 轮：窗口唯一新发布 Letta Code 0.34.99 入窗，四论文深挖
+
+- Round 218 (2026-12-15 07:09, window 04:09 → 07:09; skill references 0.215.0 → 0.216.0). Cross-track: Letta Code 0.34.99 the only new release inside the window, no other new stable release on the four tracks; four paper deep dives (routing×KV joint design, recovery empirics, forgetting counterexample, skill discovery; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 218 轮（2026-12-15 07:09，窗口 04:09 → 07:09；技能参考 0.215.0 → 0.216.0）。跨轨：窗口唯一新发布 Letta Code 0.34.99 入窗，其余四轨无新稳定版；四论文深挖（路由×KV 联合／恢复实证／遗忘反例／技能发现，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-15 — Round 217: no new stable release on any of the four tracks, Letta Code gap closed just after the window, and four paper deep dives / 第 217 轮：四轨无新稳定发布，Letta Code 缺口窗后闭合，四论文深挖
 
 - Round 217 (2026-12-15 04:09, window 01:09 → 04:09; skill references 0.214.0 → 0.215.0). Cross-track: no new stable release on any of the four tracks; Letta Code 0.34.99 was released two minutes after the window closed, closing that gap, and Claude Code 2.1.347 from eight minutes before the window was noted; four paper deep dives (cascade-deployment joint design, error-checkpoint recovery, write-time conflict, handover-condition selection; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

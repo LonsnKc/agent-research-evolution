@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-16 — Round 224: no new stable release on any of the four tracks, and four paper deep dives / 第 224 轮：四轨无新稳定发布，四论文深挖
+
+- Round 224 (2026-12-16 01:09, window 22:09 → 01:09; skill references 0.221.0 → 0.222.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (RouterWise, MSK-CRAFT, ActionRAG, AS1Bench; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 224 轮（2026-12-16 01:09，窗口 22:09 → 01:09；技能参考 0.221.0 → 0.222.0）。跨轨：四轨无新稳定发布；四论文深挖（RouterWise／MSK-CRAFT／ActionRAG／AS1Bench，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-15 — Round 223: no new stable release on any of the four tracks, and four paper deep dives / 第 223 轮：四轨无新稳定发布，四论文深挖
 
 - Round 223 (2026-12-15 22:09, window 19:09 → 22:09; skill references 0.220.0 → 0.221.0). Cross-track: no new stable release on any of the four tracks; four paper deep dives (MultiTurnRoute, Retry/Repeat/Quit, AgentMemRec, SLBench; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

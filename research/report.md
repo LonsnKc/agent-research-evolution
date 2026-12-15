@@ -2080,3 +2080,6 @@
 
 ## 2026-12-15 22:09 第223轮小结（版本0.220.0→0.221.0）
 - 四轨窗口无新稳定发布，16条增量（4通过/12暂定，执行者自验）；文件变更：四references轮次文件、VERSION、CHANGELOG、STATE、四track、PRACTICAL暂定清单、水位。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。
+
+## 2026-12-16 01:09 第224轮小结（版本0.221.0→0.222.0）
+- 四轨窗口无新稳定发布，16条增量（4通过/12暂定，执行者自验）；文件变更：四references轮次文件、VERSION、CHANGELOG、STATE、四track、PRACTICAL暂定清单、水位。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-16 — Round 228: no new stable release on any of the four tracks, OpenRouter catalogue 473, and four paper deep dives / 第 228 轮：四轨无新稳定版、OpenRouter 目录 473，四论文深挖
+
+- Round 228 (2026-12-16 13:09, window 10:09 → 13:09; skill references 0.225.0 → 0.226.0). Cross-track: no new stable release across the four tracks, OpenRouter catalogue 473; four paper deep dives (self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 228 轮（2026-12-16 13:09，窗口 10:09 → 13:09；技能参考 0.225.0 → 0.226.0）。跨轨：四轨无新稳定版、OpenRouter 目录 473；四论文深挖（自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-16 — Round 227: no new stable release, Gemini nightly only, OpenRouter catalogue 473 just before the window, and four paper deep dives / 第 227 轮：四轨无新稳定版，Gemini 仅 nightly、OpenRouter 目录 473 新增在窗前，四论文深挖
 
 - Round 227 (2026-12-16 10:09, window 07:09 → 10:09; skill references 0.224.0 → 0.225.0). Cross-track: no new stable release across the four tracks, Gemini nightly only, OpenRouter catalogue 473 added just before the window; four paper deep dives (SafeCache, vHarness, Build on Recall, ToolDerive; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.

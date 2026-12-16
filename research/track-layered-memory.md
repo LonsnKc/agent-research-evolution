@@ -1817,3 +1817,6 @@
 
 ## 2026-12-16 07:09 第226轮
 - 增量见refined/20261216-0709/delta.md对应条目；剩余未核实缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。
+
+## 2026-12-16 13:09 第228轮
+- 记忆：窗口四轨无新稳定版+论文深挖1篇（见refined/20261216-1309/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

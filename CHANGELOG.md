@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-16 — Round 230: only new releases letta-code 0.34.102/0.34.103, OpenRouter catalogue 473, and four paper deep dives / 第 230 轮：唯一新版 letta-code 0.34.102/0.34.103、OpenRouter 目录 473，四论文深挖
+
+- Round 230 (2026-12-16 19:09, window 16:09 → 19:09; skill references 0.227.0 → 0.228.0). Cross-track: the only new releases were letta-code 0.34.102/0.34.103, with no other new stable release, OpenRouter catalogue 473; four paper deep dives (self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only official hit rate, split proposal.
+- 第 230 轮（2026-12-16 19:09，窗口 16:09 → 19:09；技能参考 0.227.0 → 0.228.0）。跨轨：唯一新版 letta-code 0.34.102/0.34.103，其余无新稳定版、OpenRouter 目录 473；四论文深挖（自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 官方命中率、拆分提案。
+
 ## 2026-12-16 — Round 229: no new stable release on any of the four tracks, OpenRouter catalogue 472, and four paper deep dives / 第 229 轮：四轨无新稳定版、OpenRouter 目录 472，四论文深挖
 
 - Round 229 (2026-12-16 16:09, window 13:09 → 16:09; skill references 0.226.0 → 0.227.0). Cross-track: no new stable release across the four tracks, OpenRouter catalogue 472; four paper deep dives (self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only official hit rate, split proposal.

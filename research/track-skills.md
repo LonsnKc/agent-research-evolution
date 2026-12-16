@@ -1839,3 +1839,6 @@
 
 ## 2026-12-16 16:09 第229轮
 - 技能：窗口四轨无新稳定版+论文深挖1篇（见refined/20261216-1609/delta.md）；补记：第227轮本轨小节此前缺失，其增量见refined/20261216-1009/delta.md。剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。
+
+## 2026-12-16 19:09 第230轮
+- 技能：窗口唯一新版letta-code两版+论文深挖1篇（见refined/20261216-1909/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。

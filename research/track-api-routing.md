@@ -1867,3 +1867,6 @@
 
 ## 2026-12-16 19:09 第230轮
 - 路由：窗口唯一新版letta-code两版+论文深挖1篇（见refined/20261216-1909/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。
+
+## 2026-12-16 22:09 第231轮
+- 路由：窗口无新稳定版+论文深挖1篇（见refined/20261216-2209/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。

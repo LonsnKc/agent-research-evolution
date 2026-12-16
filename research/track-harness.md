@@ -1846,3 +1846,6 @@
 
 ## 2026-12-16 22:09 第231轮
 - Harness：窗口无新稳定版+论文深挖1篇（见refined/20261216-2209/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。
+
+## 2026-12-17 01:09 第232轮
+- Harness：窗口唯一新版inspect-ai0.3.298+论文深挖1篇（见refined/20261217-0109/delta.md）；剩余缺口：Graphiti正式版、Agents SDK转正、name-only官方命中率、拆分提案。

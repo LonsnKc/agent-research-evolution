@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-17 — Round 233: new stable releases LiteLLM 1.114.0, langgraph 1.3.4, Claude Code latest 2.1.350, and four paper deep dives / 第 233 轮：新稳定版 LiteLLM 1.114.0、langgraph 1.3.4、Claude Code latest 2.1.350，四论文深挖
+
+- Round 233 (2026-12-17 04:09, window 01:09 → 04:09; skill references 0.230.0 → 0.231.0). Cross-track: new stable releases LiteLLM 1.114.0, langgraph 1.3.4, and Claude Code latest 2.1.350; four paper deep dives (self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only official hit rate, split proposal.
+- 第 233 轮（2026-12-17 04:09，窗口 01:09 → 04:09；技能参考 0.230.0 → 0.231.0）。跨轨：新稳定版 LiteLLM 1.114.0、langgraph 1.3.4、Claude Code latest 2.1.350；四论文深挖（自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 官方命中率、拆分提案。
+
 ## 2026-12-17 — Round 232: only new stable release inspect-ai 0.3.298, OpenRouter catalogue 473, and four paper deep dives / 第 232 轮：唯一新稳定版 inspect-ai 0.3.298、OpenRouter 目录 473，四论文深挖
 
 - Round 232 (2026-12-17 01:09, window 22:09 → 01:09; skill references 0.229.0 → 0.230.0). Cross-track: the only new stable release was inspect-ai 0.3.298, OpenRouter catalogue 473; four paper deep dives (self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only official hit rate, split proposal.

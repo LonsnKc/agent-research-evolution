@@ -2089,3 +2089,6 @@
 
 ## 2026-12-16 07:09 第226轮小结（版本0.223.0→0.224.0）
 - 窗口agent-framework PyPI同步、Gemini/Codex新版、Claude latest晋升、OpenRouter新上架，16条增量（4通过/12暂定，执行者自验）；文件变更：四references轮次文件、VERSION、CHANGELOG、STATE、四track、PRACTICAL暂定清单、水位。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。
+
+## 2026-12-16 10:09 第227轮小结（版本0.224.0→0.225.0）
+- 窗口四轨无新稳定版（Gemini仅nightly、OpenRouter473新增在窗前），16条增量（4通过/12暂定，执行者自验）；文件变更：四references轮次文件、VERSION、CHANGELOG（含223–226补记）、STATE、四track、PRACTICAL暂定清单、水位。剩余缺口：Graphiti正式版、Agents SDK转正、name-only命中率、拆分提案。

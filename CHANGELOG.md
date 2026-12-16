@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-16 — Round 226: agent-framework 1.28.0 PyPI sync, Gemini CLI 0.74.0, Codex 0.178.0, Claude Code latest 2.1.348, OpenRouter new listings, and four paper deep dives / 第 226 轮：agent-framework 1.28.0 PyPI 同步、Gemini CLI 0.74.0、Codex 0.178.0、Claude Code latest 晋升 2.1.348、OpenRouter 新上架，四论文深挖
+
+- Round 226 (2026-12-16 07:09, window 04:09 → 07:09; skill references 0.223.0 → 0.224.0). Cross-track: agent-framework 1.28.0 PyPI sync, Gemini CLI 0.74.0, Codex 0.178.0, Claude Code latest promoted to 2.1.348, OpenRouter two new listings; four paper deep dives (Glance, trace-label measurement audit, Mem++, SkillReason; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only hit rate, split proposal.
+- 第 226 轮（2026-12-16 07:09，窗口 04:09 → 07:09；技能参考 0.223.0 → 0.224.0）。跨轨：agent-framework 1.28.0 PyPI 同步、Gemini CLI 0.74.0、Codex 0.178.0、Claude Code latest 晋升 2.1.348、OpenRouter 新上架 2 个；四论文深挖（Glance／trace 标签测量审计／Mem++／SkillReason，自报）。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、name-only 命中率、拆分提案。
+
 ## 2026-12-16 — Round 225: langgraph-cli 0.5.2 and Agent Framework 1.28.0 (GitHub) in-window, OpenRouter new listing, and four paper deep dives / 第 225 轮：langgraph-cli 0.5.2 与 Agent Framework 1.28.0（GitHub）入窗、OpenRouter 新上架，四论文深挖
 
 - Round 225 (2026-12-16 04:09, window 01:09 → 04:09; skill references 0.222.0 → 0.223.0). Cross-track: langgraph-cli 0.5.2 and Microsoft Agent Framework python-1.28.0 (GitHub release, PyPI not yet synced) in-window, OpenRouter one new listing, no other new stable release; four paper deep dives (RIVET, Playground Platform, WorldMemArena, AeroPilot; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, Agent Framework PyPI sync, name-only hit rate, split proposal.

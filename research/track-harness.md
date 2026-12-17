@@ -1858,3 +1858,6 @@
 
 ## 2026-12-17 第235轮
 - Harness：google-adk2.17.0/claude-agent-sdk0.2.198，SnapClaw；缺口Agents SDK转正。
+
+## 2026-12-17 第236轮
+- Harness：无新稳定版，RehearseBot预演门；缺口Agents SDK转正。

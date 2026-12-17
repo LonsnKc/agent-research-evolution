@@ -1882,3 +1882,6 @@
 
 ## 2026-12-17 第235轮
 - 路由：无新稳定版，RouteLeak；缺口LiteLLM1.115.0转正、Portkey GitHub通道。
+
+## 2026-12-17 第236轮
+- 路由：LiteLLM1.112.8，结构感知不确定性路由；缺口LiteLLM1.115.0转正、OpenRouter计数口径。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-17 — Round 236: only new stable release LiteLLM 1.112.8, 16 increments across the four tracks / 第 236 轮：唯一新稳定版 LiteLLM 1.112.8，四轨 16 条增量
+
+- Round 236 (2026-12-17 13:09, window 10:09 → 13:09; skill references 0.233.0 → 0.234.0). Cross-track: the only new stable release in the window was LiteLLM 1.112.8; 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, LiteLLM 1.115.0 promotion, OpenRouter counting basis, name-only official hit rate, split proposal.
+- 第 236 轮（2026-12-17 13:09，窗口 10:09 → 13:09；技能参考 0.233.0 → 0.234.0）。跨轨：窗口内唯一新稳定版 LiteLLM 1.112.8；16 条增量落入四篇轨道笔记。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、LiteLLM 1.115.0 转正、OpenRouter 计数口径、name-only 官方命中率、拆分提案。
+
 ## 2026-12-17 — Round 235: google-adk 2.17.0 and claude-agent-sdk 0.2.198, Claude 2.1.351 promoted to latest, no new stable release on the routing or memory tracks / 第 235 轮：google-adk 2.17.0、claude-agent-sdk 0.2.198，Claude 2.1.351 转正 latest，路由与记忆轨无新稳定版
 
 - Round 235 (2026-12-17 10:09, window 07:09 → 10:09; skill references 0.232.0 → 0.233.0). Cross-track: google-adk 2.17.0 and claude-agent-sdk 0.2.198 on the harness track, Claude 2.1.351 promoted to latest on the skills track, no new stable release on the routing or memory tracks with mirix settled at 0.1.7; track deep dives RouteLeak, SnapClaw, T²-Cache, and an overfitting validation gate. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, LiteLLM 1.115.0 promotion, name-only official hit rate, split proposal.

@@ -1864,3 +1864,6 @@
 
 ## 2026-12-17 第237轮
 - Harness：无新稳定版，AgentOrdeal安全评估规范；缺口Agents SDK转正。
+
+## 2026-12-17 第238轮
+- Harness：无新稳定版、openai-agents0.27.0正式版口径澄清，PS-Harness硬门；缺口1.0转正。

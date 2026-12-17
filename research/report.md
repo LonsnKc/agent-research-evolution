@@ -2131,3 +2131,6 @@
 
 ## 第240轮小结（2026-12-18 01:09，0.237.0→0.238.0）
 - 窗口14:09–17:09Z新正式版graphiti-core1.0.1、Claude Code next2.1.352未转正，OpenRouter473/470；16条增量落入四篇轮次文件，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only官方命中率、OpenRouter计数口径、api-routing-rounds拆分提案。
+
+## 第241轮小结（2026-12-18 04:09，0.238.0→0.239.0）
+- 窗口17:09–20:09Z新版claude-agent-sdk0.2.199（Alpha）、letta-code0.34.104、Claude Code v2.1.352转正，OpenRouter473/470不变；16条增量落入四篇新轮次detail文件，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only官方命中率、OpenRouter计数口径。

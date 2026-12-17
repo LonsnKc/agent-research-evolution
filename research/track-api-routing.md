@@ -1879,3 +1879,6 @@
 
 ## 2026-12-17 第234轮
 - 路由：LiteLLM LTS1.108.32/Bifrost framework1.17.1，UnifiedSparse；缺口OpenRouter全目录口径。
+
+## 2026-12-17 第235轮
+- 路由：无新稳定版，RouteLeak；缺口LiteLLM1.115.0转正、Portkey GitHub通道。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-17 — Round 235: google-adk 2.17.0 and claude-agent-sdk 0.2.198, Claude 2.1.351 promoted to latest, no new stable release on the routing or memory tracks / 第 235 轮：google-adk 2.17.0、claude-agent-sdk 0.2.198，Claude 2.1.351 转正 latest，路由与记忆轨无新稳定版
+
+- Round 235 (2026-12-17 10:09, window 07:09 → 10:09; skill references 0.232.0 → 0.233.0). Cross-track: google-adk 2.17.0 and claude-agent-sdk 0.2.198 on the harness track, Claude 2.1.351 promoted to latest on the skills track, no new stable release on the routing or memory tracks with mirix settled at 0.1.7; track deep dives RouteLeak, SnapClaw, T²-Cache, and an overfitting validation gate. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, LiteLLM 1.115.0 promotion, name-only official hit rate, split proposal.
+- 第 235 轮（2026-12-17 10:09，窗口 07:09 → 10:09；技能参考 0.232.0 → 0.233.0）。跨轨：Harness 轨 google-adk 2.17.0、claude-agent-sdk 0.2.198，技能轨 Claude 2.1.351 转正 latest，路由与记忆轨无新稳定版、mirix 定案 0.1.7；四轨深挖 RouteLeak／SnapClaw／T²-Cache／过拟合验证门。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、LiteLLM 1.115.0 转正、name-only 官方命中率、拆分提案。
+
 ## 2026-12-17 — Round 234: LiteLLM LTS 1.108.32 and Bifrost framework 1.17.1, no new stable release on the other three tracks, and four paper deep dives / 第 234 轮：LiteLLM LTS 1.108.32、Bifrost framework 1.17.1，其余三轨无新稳定版，四论文深挖
 
 - Round 234 (2026-12-17 07:09, window 04:09 → 07:09; skill references 0.231.0 → 0.232.0). Cross-track: LiteLLM LTS 1.108.32 and Bifrost framework 1.17.1 on the routing track, no new stable release on the other three tracks; four paper deep dives (UnifiedSparse, SBX, MemForage, SkillRefiner; self-reported). Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, name-only official hit rate, mirix scope, SBX full-text check, split proposal.

@@ -1854,3 +1854,6 @@
 
 ## 2026-12-17 第234轮
 - 技能：无新稳定版，SkillRefiner；缺口name-only官方命中率、Claude2.1.351转正。
+
+## 2026-12-17 第235轮
+- 技能：Claude2.1.351转正latest，过拟合验证门；缺口name-only官方命中率、stable通道。

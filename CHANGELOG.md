@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-17 — Round 237: no new stable release across the four tracks, LiteLLM 1.113.6 noted from before the window, OpenRouter 472/469, 16 increments / 第 237 轮：四轨无新稳定版、LiteLLM 1.113.6 窗前补记、OpenRouter 472/469，四轨 16 条增量
+
+- Round 237 (2026-12-17 16:09, window 13:09 → 16:09; skill references 0.234.0 → 0.235.0). Cross-track: no new stable release across the four tracks in the window (LiteLLM 1.113.6 noted from before the window, OpenRouter 472/469); 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, LiteLLM 1.115.0 promotion, OpenRouter counting basis, name-only official hit rate, split proposal.
+- 第 237 轮（2026-12-17 16:09，窗口 13:09 → 16:09；技能参考 0.234.0 → 0.235.0）。跨轨：窗口内四轨无新稳定版（LiteLLM 1.113.6 窗前补记、OpenRouter 472/469）；16 条增量落入四篇轨道笔记。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、Agents SDK 转正、LiteLLM 1.115.0 转正、OpenRouter 计数口径、name-only 官方命中率、拆分提案。
+
 ## 2026-12-17 — Round 236: only new stable release LiteLLM 1.112.8, 16 increments across the four tracks / 第 236 轮：唯一新稳定版 LiteLLM 1.112.8，四轨 16 条增量
 
 - Round 236 (2026-12-17 13:09, window 10:09 → 13:09; skill references 0.233.0 → 0.234.0). Cross-track: the only new stable release in the window was LiteLLM 1.112.8; 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, Agents SDK general availability, LiteLLM 1.115.0 promotion, OpenRouter counting basis, name-only official hit rate, split proposal.

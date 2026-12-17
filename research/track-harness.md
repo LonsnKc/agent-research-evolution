@@ -1861,3 +1861,6 @@
 
 ## 2026-12-17 第236轮
 - Harness：无新稳定版，RehearseBot预演门；缺口Agents SDK转正。
+
+## 2026-12-17 第237轮
+- Harness：无新稳定版，AgentOrdeal安全评估规范；缺口Agents SDK转正。

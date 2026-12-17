@@ -2128,3 +2128,6 @@
 
 ## 第239轮小结（2026-12-17 22:09，0.236.0→0.237.0）
 - 窗口11:09–14:09Z唯一新稳定版OpenCode v2.6.1（无技能条目），OpenRouter472/469不变；16条增量落入四篇轮次文件，自验4通过/12未验证暂定（执行者自验）；剩余缺口：Graphiti正式版、LiteLLM1.115.0转正、OpenRouter计数口径、name-only官方命中率、api-routing-rounds拆分提案。
+
+## 第240轮小结（2026-12-18 01:09，0.237.0→0.238.0）
+- 窗口14:09–17:09Z新正式版graphiti-core1.0.1、Claude Code next2.1.352未转正，OpenRouter473/470；16条增量落入四篇轮次文件，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only官方命中率、OpenRouter计数口径、api-routing-rounds拆分提案。

@@ -1867,3 +1867,6 @@
 
 ## 2026-12-17 第238轮
 - Harness：无新稳定版、openai-agents0.27.0正式版口径澄清，PS-Harness硬门；缺口1.0转正。
+
+## 2026-12-17 第239轮
+- Harness：无新稳定版，STEP-NC证据harness；缺口Agents SDK 1.0转正。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-17 — Round 239: the only new stable release was OpenCode v2.6.1 (no skill entries), OpenRouter 472/469 unchanged, 16 increments / 第 239 轮：唯一新稳定版 OpenCode v2.6.1（无技能条目），OpenRouter 472/469 不变，四轨 16 条增量
+
+- Round 239 (2026-12-17 22:09, window 19:09 → 22:09; skill references 0.236.0 → 0.237.0). Cross-track: the only new stable release in the window was OpenCode v2.6.1 (no skill entries), with OpenRouter 472/469 unchanged; 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, LiteLLM 1.115.0 promotion, OpenRouter counting basis, name-only official hit rate, api-routing-rounds split proposal.
+- 第 239 轮（2026-12-17 22:09，窗口 19:09 → 22:09；技能参考 0.236.0 → 0.237.0）。跨轨：窗口内唯一新稳定版 OpenCode v2.6.1（无技能条目），OpenRouter 472/469 不变；16 条增量落入四篇轨道笔记。自验 4 通过 / 12 暂定。剩余缺口：Graphiti 正式版、LiteLLM 1.115.0 转正、OpenRouter 计数口径、name-only 官方命中率、api-routing-rounds 拆分提案。
+
 ## 2026-12-17 — Round 238: the only new stable release was OpenCode v2.6.0 (MCP skills exposed by default), OpenRouter 472/469 unchanged, 16 increments / 第 238 轮：唯一新稳定版 OpenCode v2.6.0（MCP 技能默认暴露），OpenRouter 472/469 不变，四轨 16 条增量
 
 - Round 238 (2026-12-17 19:09, window 16:09 → 19:09; skill references 0.235.0 → 0.236.0). Cross-track: the only new stable release in the window was OpenCode v2.6.0 (MCP skills exposed by default), with OpenRouter 472/469 unchanged; 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: Graphiti formal release, LiteLLM 1.115.0 promotion, OpenRouter counting basis, name-only official hit rate, api-routing-rounds split proposal.

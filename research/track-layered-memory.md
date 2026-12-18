@@ -1877,3 +1877,6 @@
 
 ## 2026-12-18 第247轮
 - 记忆：无新版，受治理PostgreSQL记忆；缺口无。
+
+## 2026-12-19 01:09 第248轮
+- 记忆：窗口无新版+MemSurgeon毒条目组修复（见refined/20261219-0109/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-18 — Round 246: no new stable release across the four tracks, LiteLLM 1.115.0 still rc2, OpenRouter 472, 16 increments / 第 246 轮：四轨无新稳定版、LiteLLM 1.115.0 仍 rc2，OpenRouter 472，四轨 16 条增量
+
+- Round 246 (2026-12-18 19:09, window 16:09 → 19:09; skill references 0.243.0 → 0.244.0). Cross-track: no new stable release across the four tracks in the window, LiteLLM 1.115.0 still rc2, OpenRouter 472; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis, Bifrost submodule recheck.
+- 第 246 轮（2026-12-18 19:09，窗口 16:09 → 19:09；技能参考 0.243.0 → 0.244.0）。跨轨：窗口内四轨无新稳定版、LiteLLM 1.115.0 仍 rc2，OpenRouter 472；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 官方命中率、OpenRouter 计数口径、Bifrost 子模块复核。
+
 ## 2026-12-18 — Round 245: only new release letta-code 0.34.105, LiteLLM 1.115.0 still rc2, OpenRouter 472, 16 increments / 第 245 轮：唯一新版 letta-code 0.34.105、LiteLLM 1.115.0 仍 rc2，OpenRouter 472，四轨 16 条增量
 
 - Round 245 (2026-12-18 16:09, window 13:09 → 16:09; skill references 0.242.0 → 0.243.0). Cross-track: the only new release in the window was letta-code 0.34.105, LiteLLM 1.115.0 still rc2, OpenRouter 472; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis, Bifrost submodule recheck.

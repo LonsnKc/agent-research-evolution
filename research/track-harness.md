@@ -1870,3 +1870,15 @@
 
 ## 2026-12-17 第239轮
 - Harness：无新稳定版，STEP-NC证据harness；缺口Agents SDK 1.0转正。
+
+## 2026-12-18 第240轮
+- Harness：无新稳定版，NetHack+检查点；缺口Agents SDK 1.0转正。（243轮补记）
+
+## 2026-12-18 第241轮
+- Harness：claude-agent-sdk0.2.199（Alpha），检查点错配；缺口Agents SDK 1.0转正。（243轮补记）
+
+## 2026-12-18 第242轮
+- Harness：无新稳定版，多数票评审；缺口Agents SDK 1.0转正。（243轮补记）
+
+## 2026-12-18 第243轮
+- Harness：google-adk2.17.1窗内新稳定版，回声陷阱；缺口Agents SDK 1.0转正。

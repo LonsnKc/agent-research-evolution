@@ -1869,3 +1869,15 @@
 
 ## 2026-12-17 第239轮
 - 技能：OpenCode v2.6.1无技能条目，跨客户端技能投毒；缺口name-only官方命中率。
+
+## 2026-12-18 第240轮
+- 技能：Claude Code next2.1.352未转正，SkillGEM；缺口name-only官方命中率。（243轮补记）
+
+## 2026-12-18 第241轮
+- 技能：Claude Code v2.1.352转正，DxSkill；缺口name-only官方命中率。（243轮补记）
+
+## 2026-12-18 第242轮
+- 技能：OpenCode v2.6.3/Gemini v0.74.1/Codex rust-v0.179.0，SELAS；缺口name-only官方命中率。（243轮补记）
+
+## 2026-12-18 第243轮
+- 技能：四宿主无新稳定版（Gemini仅nightly），PRISM-DS；缺口name-only官方命中率。

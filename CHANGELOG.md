@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-18 — Round 247: only new stable release OpenCode v2.6.4, two Bifrost submodule versions, LiteLLM 1.115.0 still rc2, OpenRouter 472, 16 increments / 第 247 轮：唯一新稳定版 OpenCode v2.6.4、Bifrost 子模块两版、LiteLLM 1.115.0 仍 rc2，OpenRouter 472，四轨 16 条增量
+
+- Round 247 (2026-12-18 22:09, window 19:09 → 22:09; skill references 0.244.0 → 0.245.0). Cross-track: the only new stable release in the window was OpenCode v2.6.4, with two Bifrost submodule versions, LiteLLM 1.115.0 still rc2, OpenRouter 472; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis.
+- 第 247 轮（2026-12-18 22:09，窗口 19:09 → 22:09；技能参考 0.244.0 → 0.245.0）。跨轨：窗口内唯一新稳定版 OpenCode v2.6.4、Bifrost 子模块两版、LiteLLM 1.115.0 仍 rc2，OpenRouter 472；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 官方命中率、OpenRouter 计数口径。
+
 ## 2026-12-18 — Round 246: no new stable release across the four tracks, LiteLLM 1.115.0 still rc2, OpenRouter 472, 16 increments / 第 246 轮：四轨无新稳定版、LiteLLM 1.115.0 仍 rc2，OpenRouter 472，四轨 16 条增量
 
 - Round 246 (2026-12-18 19:09, window 16:09 → 19:09; skill references 0.243.0 → 0.244.0). Cross-track: no new stable release across the four tracks in the window, LiteLLM 1.115.0 still rc2, OpenRouter 472; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis, Bifrost submodule recheck.

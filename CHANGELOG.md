@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-19 — Round 249: new stable releases openai-agents 0.28.0 and letta-code 0.34.106, Claude next 2.1.353 not yet promoted, LiteLLM 1.115.0 still rc2, OpenRouter 475, 16 increments / 第 249 轮：新稳定版 openai-agents 0.28.0、letta-code 0.34.106，Claude next 2.1.353 未转正，LiteLLM 1.115.0 仍 rc2，OpenRouter 475，四轨 16 条增量
+
+- Round 249 (2026-12-19 04:09, window 01:09 → 04:09; skill references 0.246.0 → 0.247.0). Cross-track: new stable releases openai-agents 0.28.0 and letta-code 0.34.106, Claude next 2.1.353 not yet promoted, LiteLLM 1.115.0 still rc2, OpenRouter 475 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis.
+- 第 249 轮（2026-12-19 04:09，窗口 01:09 → 04:09；技能参考 0.246.0 → 0.247.0）。跨轨：新稳定版 openai-agents 0.28.0、letta-code 0.34.106，Claude next 2.1.353 未转正，LiteLLM 1.115.0 仍 rc2，OpenRouter 475（窗内新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径。
+
 ## 2026-12-19 — Round 248: new stable releases Bifrost framework/v1.18.0 and langgraph 1.3.5, OpenRouter 472 → 474, LiteLLM 1.115.0 still rc2, 16 increments / 第 248 轮：新稳定版 Bifrost framework/v1.18.0、langgraph 1.3.5，OpenRouter 472 → 474，LiteLLM 1.115.0 仍 rc2，四轨 16 条增量
 
 - Round 248 (2026-12-19 01:09, window 22:09 → 01:09; skill references 0.245.0 → 0.246.0). Cross-track: new stable releases Bifrost framework/v1.18.0 and langgraph 1.3.5, OpenRouter 472 → 474, LiteLLM 1.115.0 still rc2; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis.

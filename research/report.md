@@ -2155,3 +2155,6 @@
 
 ## 第248轮小结（2026-12-19 01:09，0.245.0→0.246.0）
 - 窗口2026-12-18 14:09–17:09Z新稳定版Bifrost framework/v1.18.0、langgraph1.3.5，OpenRouter472→474，LiteLLM1.115.0仍rc2；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 第249轮小结（2026-12-19 04:09，0.246.0→0.247.0）
+- 窗口2026-12-18 17:09–20:09Z新稳定版openai-agents0.28.0、letta-code0.34.106，Claude next2.1.353未转正，LiteLLM1.115.0仍rc2，OpenRouter475（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。

@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-18 — Round 244: new stable release LiteLLM 1.114.1 plus three old-line patches and google-adk parallel-line 1.40.0, OpenRouter 472, 16 increments / 第 244 轮：新稳定版 LiteLLM 1.114.1 及三条旧线补丁、google-adk 并行线 1.40.0，OpenRouter 472，四轨 16 条增量
+
+- Round 244 (2026-12-18 13:09, window 10:09 → 13:09; skill references 0.241.0 → 0.242.0). Cross-track: new stable release LiteLLM 1.114.1 plus three old-line patches and google-adk parallel-line 1.40.0, OpenRouter 472; 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis, Bifrost submodule recheck.
+- 第 244 轮（2026-12-18 13:09，窗口 10:09 → 13:09；技能参考 0.241.0 → 0.242.0）。跨轨：新稳定版 LiteLLM 1.114.1 及三条旧线补丁、google-adk 并行线 1.40.0，OpenRouter 472；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 官方命中率、OpenRouter 计数口径、Bifrost 子模块复核。
+
 ## 2026-12-18 — Round 243: only new stable release google-adk 2.17.1, OpenRouter 472/469, 16 increments / 第 243 轮：唯一新稳定版 google-adk 2.17.1，OpenRouter 472/469，四轨 16 条增量
 
 - Round 243 (2026-12-18 10:09, window 07:09 → 10:09; skill references 0.240.0 → 0.241.0). Cross-track: the only new stable release in the window was google-adk 2.17.1, OpenRouter 472/469; 16 increments landed across the four track notes. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only official hit rate, OpenRouter counting basis, Bifrost submodule recheck.

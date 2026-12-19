@@ -1933,3 +1933,6 @@
 
 ## 2026-12-19 19:09 第254轮
 - 路由：无新稳定版、OpenRouter479不变，Portal可见性控制；缺口LiteLLM1.115.0转正、SGLang GitHub同步、OpenRouter计数口径。（见refined/20261219-1909/delta.md）
+
+## 2026-12-20 01:09 第256轮
+- 路由：无新稳定版、OpenRouter479不变，共享投机语料跨租户泄漏；缺口LiteLLM1.115.0转正、SGLang GitHub同步、OpenRouter计数口径。（见refined/20261220-0109/delta.md）

@@ -4,6 +4,16 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-20 — Round 256: no new stable release found across the four tracks, OpenRouter 479 unchanged, 16 increments / 第 256 轮：四轨均未发现新稳定版，OpenRouter 479 不变，四轨 16 条增量
+
+- Round 256 (2026-12-20 01:09, window 22:09 → 01:09; skill references 0.253.0 → 0.254.0). Cross-track: no new stable release was found across the four tracks in the window (not proof none exists), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, SGLang GitHub release sync, Agents SDK 1.0, OpenRouter counting basis.
+- 第 256 轮（2026-12-20 01:09，窗口 22:09 → 01:09；技能参考 0.253.0 → 0.254.0）。跨轨：窗口内四轨均未发现新稳定版（非证明不存在），OpenRouter 479 不变（窗内 created 新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、SGLang GitHub release 同步、Agents SDK 1.0、OpenRouter 计数口径。
+
+## 2026-12-19 — Round 255: no new stable release found across the four tracks, OpenRouter 479 unchanged, 16 increments / 第 255 轮：四轨均未发现新稳定版，OpenRouter 479 不变，四轨 16 条增量
+
+- Round 255 (2026-12-19 22:09, window 19:09 → 22:09; skill references 0.252.0 → 0.253.0). Cross-track: no new stable release was found across the four tracks in the window (not proof none exists), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, SGLang GitHub release sync, Agents SDK 1.0, OpenRouter counting basis.
+- 第 255 轮（2026-12-19 22:09，窗口 19:09 → 22:09；技能参考 0.252.0 → 0.253.0）。跨轨：窗口内四轨均未发现新稳定版（非证明不存在），OpenRouter 479 不变（窗内 created 新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、SGLang GitHub release 同步、Agents SDK 1.0、OpenRouter 计数口径。
+
 ## 2026-12-19 — Round 254: no new stable release found across the four tracks, OpenRouter 479, 16 increments / 第 254 轮：四轨均未发现新稳定版，OpenRouter 479，四轨 16 条增量
 
 - Round 254 (2026-12-19 19:09, window 16:09 → 19:09; skill references 0.251.0 → 0.252.0). Cross-track: no new stable release was found across the four tracks in the window (not proof none exists), OpenRouter 479 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, SGLang GitHub release sync, Agents SDK 1.0, OpenRouter counting basis.

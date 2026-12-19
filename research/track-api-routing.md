@@ -1924,3 +1924,6 @@
 
 ## 2026-12-19 10:09 第251轮
 - 路由：无新稳定版，ToolKV工具等待KV调度；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261219-1009/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 2026-12-19 13:09 第252轮
+- 路由：LiteLLM1.114.2、SGLang1.0.1（PyPI），xInfer离线并行布局切换；缺口LiteLLM1.115.0转正、SGLang GitHub同步、OpenRouter计数口径。（见refined/20261219-1309/delta.md）

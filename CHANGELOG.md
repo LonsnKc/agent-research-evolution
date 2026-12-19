@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-19 — Round 252: new stable releases LiteLLM 1.114.2 and SGLang 1.0.1 (PyPI basis), OpenRouter 477, 16 increments / 第 252 轮：新稳定版 LiteLLM 1.114.2、SGLang 1.0.1（PyPI 口径），OpenRouter 477，四轨 16 条增量
+
+- Round 252 (2026-12-19 13:09, window 10:09 → 13:09; skill references 0.249.0 → 0.250.0). Cross-track: new stable releases LiteLLM 1.114.2 and SGLang 1.0.1 (PyPI basis), OpenRouter 477 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, SGLang GitHub release sync, Agents SDK 1.0, OpenRouter counting basis.
+- 第 252 轮（2026-12-19 13:09，窗口 10:09 → 13:09；技能参考 0.249.0 → 0.250.0）。跨轨：新稳定版 LiteLLM 1.114.2、SGLang 1.0.1（PyPI 口径），OpenRouter 477（窗内 created 新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、SGLang GitHub release 同步、Agents SDK 1.0、OpenRouter 计数口径。
+
 ## 2026-12-19 — Round 251: only new release letta-code 0.34.108, LiteLLM 1.115.0 still rc2, OpenRouter 475, 16 increments / 第 251 轮：唯一新版 letta-code 0.34.108，LiteLLM 1.115.0 仍 rc2，OpenRouter 475，四轨 16 条增量
 
 - Round 251 (2026-12-19 10:09, window 07:09 → 10:09; skill references 0.248.0 → 0.249.0). Cross-track: the only new release in the window was letta-code 0.34.108, LiteLLM 1.115.0 still rc2, OpenRouter 475 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP Skills implementation details.

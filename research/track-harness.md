@@ -1900,3 +1900,6 @@
 
 ## 2026-12-19 10:09 第251轮
 - Harness：无新版，工具静默失败；缺口Agents SDK 1.0。（见refined/20261219-1009/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 2026-12-19 13:09 第252轮
+- Harness：无新版，CapProof证明携带授权；缺口Agents SDK 1.0、MCP Skills实现细节。（见refined/20261219-1309/delta.md）

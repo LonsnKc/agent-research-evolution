@@ -2158,3 +2158,6 @@
 
 ## 第249轮小结（2026-12-19 04:09，0.246.0→0.247.0）
 - 窗口2026-12-18 17:09–20:09Z新稳定版openai-agents0.28.0、letta-code0.34.106，Claude next2.1.353未转正，LiteLLM1.115.0仍rc2，OpenRouter475（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 第250轮小结（2026-12-19 07:09，0.247.0→0.248.0）
+- 窗口2026-12-18 20:09–23:09Z新版claude-agent-sdk0.2.200（Alpha）、letta-code0.34.107、Claude Code v2.1.353转正（Skills from MCP servers正式可用），LiteLLM1.115.0仍rc2，OpenRouter477（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP Skills实现细节。

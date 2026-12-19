@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-19 — Round 250: new releases claude-agent-sdk 0.2.200 (Alpha) and letta-code 0.34.107, Claude Code v2.1.353 promoted, LiteLLM 1.115.0 still rc2, OpenRouter 477, 16 increments / 第 250 轮：新版 claude-agent-sdk 0.2.200（Alpha）、letta-code 0.34.107，Claude Code v2.1.353 转正，LiteLLM 1.115.0 仍 rc2，OpenRouter 477，四轨 16 条增量
+
+- Round 250 (2026-12-19 07:09, window 04:09 → 07:09; skill references 0.247.0 → 0.248.0). Cross-track: new releases claude-agent-sdk 0.2.200 (Alpha) and letta-code 0.34.107, Claude Code v2.1.353 promoted (Skills from MCP servers generally available), LiteLLM 1.115.0 still rc2, OpenRouter 477 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP Skills implementation details.
+- 第 250 轮（2026-12-19 07:09，窗口 04:09 → 07:09；技能参考 0.247.0 → 0.248.0）。跨轨：新版 claude-agent-sdk 0.2.200（Alpha）、letta-code 0.34.107，Claude Code v2.1.353 转正（Skills from MCP servers 正式可用），LiteLLM 1.115.0 仍 rc2，OpenRouter 477（窗内新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径、MCP Skills 实现细节。
+
 ## 2026-12-19 — Round 249: new stable releases openai-agents 0.28.0 and letta-code 0.34.106, Claude next 2.1.353 not yet promoted, LiteLLM 1.115.0 still rc2, OpenRouter 475, 16 increments / 第 249 轮：新稳定版 openai-agents 0.28.0、letta-code 0.34.106，Claude next 2.1.353 未转正，LiteLLM 1.115.0 仍 rc2，OpenRouter 475，四轨 16 条增量
 
 - Round 249 (2026-12-19 04:09, window 01:09 → 04:09; skill references 0.246.0 → 0.247.0). Cross-track: new stable releases openai-agents 0.28.0 and letta-code 0.34.106, Claude next 2.1.353 not yet promoted, LiteLLM 1.115.0 still rc2, OpenRouter 475 (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis.

@@ -1921,3 +1921,6 @@
 
 ## 2026-12-19 01:09 第248轮
 - 路由：窗口Bifrost framework/v1.18.0+OpenRouter474+DP-Prefix共享前缀隐私准入（见refined/20261219-0109/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0（0.28.0待下轮入基线）、name-only命中率、OpenRouter计数口径。
+
+## 2026-12-19 10:09 第251轮
+- 路由：无新稳定版，ToolKV工具等待KV调度；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261219-1009/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。

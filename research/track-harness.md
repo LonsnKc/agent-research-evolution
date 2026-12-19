@@ -1897,3 +1897,6 @@
 
 ## 2026-12-19 01:09 第248轮
 - Harness：窗口langgraph1.3.5、openai-agents0.28.0关窗后不计+Frames缓存第三类上下文（见refined/20261219-0109/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 2026-12-19 10:09 第251轮
+- Harness：无新版，工具静默失败；缺口Agents SDK 1.0。（见refined/20261219-1009/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。

@@ -1896,3 +1896,6 @@
 
 ## 2026-12-19 01:09 第248轮
 - 技能：窗口四宿主无新稳定版+SkillContour行为证据合并审查（见refined/20261219-0109/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。
+
+## 2026-12-19 10:09 第251轮
+- 技能：四宿主无新稳定版，BadCoEvo演化环节后门；缺口name-only官方命中率。（见refined/20261219-1009/delta.md）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。

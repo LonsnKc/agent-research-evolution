@@ -1912,3 +1912,6 @@
 
 ## 2026-12-20 01:09 第256轮
 - Harness：无新版，护栏评估长程批判（150基准）；缺口Agents SDK 1.0、MCP Skills实现细节。（见refined/20261220-0109/delta.md）
+
+## 2026-12-20 04:09 第257轮
+- Harness：无新版，Agent Arena随机对照分离model/harness效应；缺口Agents SDK 1.0、MCP Skills实现细节。（见refined/20261220-0409/delta.md）

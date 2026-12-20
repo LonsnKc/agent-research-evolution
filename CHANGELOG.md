@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-20 — Round 260: no new stable release found across the four tracks, OpenRouter 479 unchanged, 16 increments / 第 260 轮：四轨均未发现新稳定版，OpenRouter 479 不变，四轨 16 条增量
+
+- Round 260 (2026-12-20 13:09, window 10:09 → 13:09; skill references 0.257.0 → 0.258.0). Cross-track: no new stable release was found across the four tracks in the window (not proof none exists), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, SGLang GitHub basis.
+- 第 260 轮（2026-12-20 13:09，窗口 10:09 → 13:09；技能参考 0.257.0 → 0.258.0）。跨轨：窗口内四轨均未发现新稳定版（非证明不存在），OpenRouter 479 不变（窗内 created 新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径、SGLang GitHub 口径。
+
 ## 2026-12-20 — Round 259: only new releases letta-code 0.34.109/0.34.110, OpenRouter 479 unchanged, 16 increments / 第 259 轮：唯一新版 letta-code 0.34.109/0.34.110，OpenRouter 479 不变，四轨 16 条增量
 
 - Round 259 (2026-12-20 10:09, window 07:09 → 10:09; skill references 0.256.0 → 0.257.0). Cross-track: the only new releases in the window were letta-code 0.34.109/0.34.110, no new stable release was found on the other three tracks (not proof none exists), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, SGLang GitHub basis.

@@ -2188,3 +2188,5 @@
 
 ## 第259轮小结（2026-12-20 10:09，0.256.0→0.257.0）
 - 窗口2026-12-19 23:09–2026-12-20 02:09Z唯一新版letta-code0.34.109/0.34.110，其余三轨未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、SGLang GitHub口径。提案：SKILL.md索引登记新detail文件。
+## 第260轮小结（2026-12-20 13:09，0.257.0→0.258.0）
+- 窗口2026-12-20 02:09–05:09Z四轨均未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、SGLang GitHub口径。提案：SKILL.md索引登记新detail文件。

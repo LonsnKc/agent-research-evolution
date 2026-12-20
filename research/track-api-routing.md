@@ -1954,3 +1954,6 @@
 
 ## 2026-12-20 22:09 第263轮
 - 无新稳定版、OpenRouter479不变，ConServe PD分离功率编排；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-2209/delta.md）
+
+## 2026-12-21 04:09 第265轮
+- 无新稳定版、OpenRouter479不变，AOD追加可观测失真KV压缩；缺口LiteLLM1.115.0转正、OpenRouter计数口径、llm-d/Portkey/Bifrost一手复核（GitHub限流二手）。（见refined/20261221-0409/delta.md）

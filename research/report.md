@@ -2182,3 +2182,6 @@
 
 ## 第257轮小结（2026-12-20 04:09，0.254.0→0.255.0）
 - 窗口2026-12-19 17:09–20:09Z四轨均未发现新稳定版（非证明不存在），SGLang GitHub v1.0.1已与PyPI对齐（订正256轮口径），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。提案：SKILL.md索引登记新detail文件。
+
+## 第258轮小结（2026-12-20 07:09，0.255.0→0.256.0）
+- 窗口2026-12-19 20:09–23:09Z唯一新稳定版OpenCode v2.6.5，其余三轨未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、SGLang GitHub口径。提案：SKILL.md索引登记新detail文件。

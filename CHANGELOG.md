@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-20 — Round 258: only new stable release OpenCode v2.6.5, OpenRouter 479 unchanged, 16 increments / 第 258 轮：唯一新稳定版 OpenCode v2.6.5，OpenRouter 479 不变，四轨 16 条增量
+
+- Round 258 (2026-12-20 07:09, window 04:09 → 07:09; skill references 0.255.0 → 0.256.0). Cross-track: the only new stable release in the window was OpenCode v2.6.5, no new stable release was found on the other three tracks (not proof none exists), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, SGLang GitHub basis.
+- 第 258 轮（2026-12-20 07:09，窗口 04:09 → 07:09；技能参考 0.255.0 → 0.256.0）。跨轨：窗口内唯一新稳定版 OpenCode v2.6.5，其余三轨未发现新稳定版（非证明不存在），OpenRouter 479 不变（窗内 created 新增 0）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.115.0 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径、SGLang GitHub 口径。
+
 ## 2026-12-20 — Round 257: no new stable release found across the four tracks, SGLang GitHub v1.0.1 aligned with PyPI, OpenRouter 479 unchanged, 16 increments / 第 257 轮：四轨均未发现新稳定版，SGLang GitHub v1.0.1 已与 PyPI 对齐，OpenRouter 479 不变，四轨 16 条增量
 
 - Round 257 (2026-12-20 04:09, window 01:09 → 04:09; skill references 0.254.0 → 0.255.0). Cross-track: no new stable release was found across the four tracks in the window (not proof none exists), SGLang GitHub v1.0.1 is now aligned with PyPI (correcting the round 256 wording), OpenRouter 479 unchanged (no new created entries in the window); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.115.0 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis.

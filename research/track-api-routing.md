@@ -1939,3 +1939,6 @@
 
 ## 2026-12-20 04:09 第257轮
 - 路由：无新稳定版、OpenRouter479不变，SGLang GitHub v1.0.1已对齐，Joint KV调度公平覆盖；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-0409/delta.md）
+
+## 2026-12-20 10:09 第259轮
+- 路由：无新稳定版、OpenRouter479不变，CP-KV Sharding分片KV；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-1009/delta.md）

@@ -1918,3 +1918,9 @@
 
 ## 2026-12-20 10:09 第259轮
 - Harness：无新版，ReAgent闭环自愈与结果门；缺口Agents SDK 1.0、MCP Skills实现细节。（见refined/20261220-1009/delta.md）
+
+## 2026-12-20 13:09 第260轮（261轮补记）
+- Harness：无新版，尺子敏感性测量失效；缺口Agents SDK 1.0。（见refined/20261220-1309/delta.md）
+
+## 2026-12-20 16:09 第261轮
+- Harness：无新版，上下文压缩证据保留基准；缺口Agents SDK 1.0。（见refined/20261220-1609/delta.md）

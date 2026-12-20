@@ -2190,3 +2190,6 @@
 - 窗口2026-12-19 23:09–2026-12-20 02:09Z唯一新版letta-code0.34.109/0.34.110，其余三轨未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、SGLang GitHub口径。提案：SKILL.md索引登记新detail文件。
 ## 第260轮小结（2026-12-20 13:09，0.257.0→0.258.0）
 - 窗口2026-12-20 02:09–05:09Z四轨均未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；16条增量落四detail，自验4通过/12暂定（执行者自验）；剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、SGLang GitHub口径。提案：SKILL.md索引登记新detail文件。
+
+## 第261轮小结（2026-12-20 16:09，0.258.0→0.259.0）
+- 窗口2026-12-20 05:09–08:09Z唯一新稳定版OpenCode v2.6.6，其余三轨未发现新稳定版（非证明不存在），OpenRouter479不变（窗内created新增0）；tok/s过载陷阱/压缩证据保留/可设阈值混合检索/MOV-Evol四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径。提案：SKILL.md索引登记新detail文件。

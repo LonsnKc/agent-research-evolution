@@ -1917,3 +1917,9 @@
 
 ## 2026-12-20 10:09 第259轮
 - 技能：无新稳定版，Repo2Reproduce技能有界控制器有状态；缺口name-only命中率。（见refined/20261220-1009/delta.md）
+
+## 2026-12-20 13:09 第260轮（261轮补记）
+- 技能：无新稳定版，InterviewEvo技能积累；缺口name-only命中率。（见refined/20261220-1309/delta.md）
+
+## 2026-12-20 16:09 第261轮
+- 技能：OpenCode v2.6.6（无技能条目），MOV-Evol程序性记忆三段；缺口name-only命中率。（见refined/20261220-1609/delta.md）

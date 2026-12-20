@@ -1942,3 +1942,9 @@
 
 ## 2026-12-20 10:09 第259轮
 - 路由：无新稳定版、OpenRouter479不变，CP-KV Sharding分片KV；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-1009/delta.md）
+
+## 2026-12-20 13:09 第260轮（261轮补记）
+- 路由：无新稳定版、OpenRouter479不变，TileKV CPU KV重构；缺口LiteLLM1.115.0转正。（见refined/20261220-1309/delta.md）
+
+## 2026-12-20 16:09 第261轮
+- 路由：无新稳定版、OpenRouter479不变，tok/s与能耗过载陷阱；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-1609/delta.md）

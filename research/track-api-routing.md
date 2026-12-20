@@ -1948,3 +1948,9 @@
 
 ## 2026-12-20 16:09 第261轮
 - 路由：无新稳定版、OpenRouter479不变，tok/s与能耗过载陷阱；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-1609/delta.md）
+
+## 2026-12-20 19:09 第262轮（263轮补记）
+- 路由：见refined/20261220-1909/delta.md。
+
+## 2026-12-20 22:09 第263轮
+- 无新稳定版、OpenRouter479不变，ConServe PD分离功率编排；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261220-2209/delta.md）

@@ -2223,3 +2223,6 @@
 
 ## 第271轮小结（2026-12-21 22:09，0.268.0→0.269.0）
 - 窗口2026-12-21 11:09Z–14:09Z四轨均未发现新稳定版（非证明不存在），llm-d限流补核成功（v1.1.0基线属实），OpenRouter482不变（窗内created新增0）；COMPASS证据取证路由/Advise-Execute-Verify确定性交手/ReMind循环记忆排序/SkillRelay跨会话产物攻击四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、OpenCode v2.6.7证实。提案：SKILL.md索引登记新detail文件。
+
+## 第272轮小结（2026-12-22 01:09，0.269.0→0.270.0）
+- 窗口2026-12-21 14:09Z–17:09Z四轨均未发现新稳定版（非证明不存在），OpenRouter482→484（max created不变、+2成因未核实），OpenCode v2.6.7有标签无Release；Backpressure多租户限额准入/RiseHarness双轨迹自进化/ConsistencyGate写入一致性准入/技能注册表认证门四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、OpenCode v2.6.7 Release证实。提案：SKILL.md索引登记新detail文件。

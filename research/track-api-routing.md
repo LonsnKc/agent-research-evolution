@@ -1957,3 +1957,6 @@
 
 ## 2026-12-21 04:09 第265轮
 - 无新稳定版、OpenRouter479不变，AOD追加可观测失真KV压缩；缺口LiteLLM1.115.0转正、OpenRouter计数口径、llm-d/Portkey/Bifrost一手复核（GitHub限流二手）。（见refined/20261221-0409/delta.md）
+
+## 2026-12-21 16:09 第269轮
+- 路由：无新稳定版、OpenRouter480不变，Orchelio prompt-blind三轴路由；缺口LiteLLM1.115.0转正、OpenRouter计数口径。（见refined/20261221-1609/delta.md）

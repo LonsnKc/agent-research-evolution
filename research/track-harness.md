@@ -1936,3 +1936,6 @@
 
 ## 2026-12-21 16:09 第269轮
 - Harness：窗内langchain-core1.9.6+langchain1.7.1，AgenttackBench长程干扰；缺口Agents SDK 1.0、MCP兼容修订diff。（见refined/20261221-1609/delta.md）
+
+## 2026-12-22 07:09 第274轮
+- Harness：窗内claude-agent-sdk0.2.201+openai-agents0.29.0，LeanGuard形式化护栏；缺口Agents SDK 1.0、MCP兼容修订diff。（见refined/20261222-0709/delta.md）

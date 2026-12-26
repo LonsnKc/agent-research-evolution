@@ -2247,3 +2247,6 @@
 
 ## 第279轮小结（2026-12-26 22:09，0.276.0→0.277.0）
 - 第279轮（2026-12-26 22:09，0.276.0→0.277.0）：窗口2026-12-26 11:09Z–14:09Z无新稳定版，窗内预发布Codex alpha.23（npm11:35Z）与OpenCode preview.10（atom12:11Z），OpenRouter491不变（窗内created新增0）；等待省电OSR逐resident余量/代码优先harness分档/Super-Mem桥记忆多归属/S1Skills上下文外选技能四论文深挖（自报，S1Skills降格）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、autogen0.14.1包名定位。
+
+## 第280轮小结（2026-12-27 01:09，0.277.0→0.278.0）
+- 第280轮（2026-12-27 01:09，0.277.0→0.278.0）：窗口2026-12-26 14:09Z–17:09Z四轨无新稳定/预发布版（非证明不存在），OpenRouter491→493但窗内created新增0（+2未归因）；Magnet缓存亲和Push&Pull/冻结项harness对比/CoMP记忆巩固价值/技能许可六处声明四论文深挖（自报，harness降格）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与+2归因、MCP兼容修订diff、autogen0.14.1包名定位、两规范仓commits面。 提案：SKILL.md索引登记新detail文件。

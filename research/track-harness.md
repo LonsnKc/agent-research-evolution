@@ -1939,3 +1939,6 @@
 
 ## 2026-12-22 07:09 第274轮
 - Harness：窗内claude-agent-sdk0.2.201+openai-agents0.29.0，LeanGuard形式化护栏；缺口Agents SDK 1.0、MCP兼容修订diff。（见refined/20261222-0709/delta.md）
+
+## 2026-12-26 16:09 第277轮
+- Harness：无新版，DiffScope效应预言机测越权；缺口Agents SDK 1.0、MCP兼容修订diff。（见refined/20261226-1609/delta.md）

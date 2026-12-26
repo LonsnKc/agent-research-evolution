@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-26 — Round 278: only new stable release letta-code 0.34.123 in the window, OpenRouter 491 unchanged, 16 increments / 第 278 轮：窗内唯一新稳定版 letta-code 0.34.123，OpenRouter 491 不变，四轨 16 条增量
+
+- Round 278 (2026-12-26 19:09, window 16:09 → 19:09; skill references 0.275.0 → 0.276.0). Cross-track: only new stable release letta-code 0.34.123 in the window, no new release found on the other three tracks (not proof none exists), OpenRouter 491 unchanged (no new created entries in the window); four papers deep-dived (routing commitment-audit support graphs, typed effect-injection testing, RepeatMem scope-complete retrieval, dual-layer skill learning; self-reported); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.116 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP compatibility revision diff, deletion/revocation reconstructability.
+- 第 278 轮（2026-12-26 19:09，窗口 16:09 → 19:09；技能参考 0.275.0 → 0.276.0）。跨轨：窗内唯一新稳定版 letta-code 0.34.123，其余三轨无新版（非证明不存在），OpenRouter 491 不变（窗内 created 新增 0）；路由承诺审计支持图、类型化效应注入测试、RepeatMem 范围完整检索、双层技能学习四论文深挖（自报）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.116 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径、MCP 兼容修订 diff、删除/撤回可重构性。
+
 ## 2026-12-26 — Round 277: no new release found across the four tracks, OpenRouter 491 unchanged, 16 increments / 第 277 轮：四轨均无新版，OpenRouter 491 不变，四轨 16 条增量
 
 - Round 277 (2026-12-26 16:09, window 13:09 → 16:09; skill references 0.274.0 → 0.275.0). Cross-track: no new release was found across the four tracks in the window (not proof none exists), OpenRouter 491 unchanged (no new created entries in the window); four papers deep-dived (ProRe plan-proposal routing, DiffScope effect oracle, MemAP executable memory, malicious-skill residual surface; self-reported); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.116 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP compatibility revision diff, deletion/revocation reconstructability.

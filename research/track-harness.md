@@ -1942,3 +1942,6 @@
 
 ## 2026-12-26 16:09 第277轮
 - Harness：无新版，DiffScope效应预言机测越权；缺口Agents SDK 1.0、MCP兼容修订diff。（见refined/20261226-1609/delta.md）
+
+## 2026-12-26 19:09 第278轮
+- Harness：letta-code 0.34.123窗内新稳定版，类型化效应注入测试；缺口Agents SDK 1.0、金额维度关系。（见refined/20261226-1909/delta.md）

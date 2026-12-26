@@ -2232,3 +2232,6 @@
 
 ## 第274轮小结（2026-12-22 07:09，0.271.0→0.272.0）
 - 窗口2026-12-21 20:09Z–23:09Z窗内新稳定版claude-agent-sdk0.2.201与openai-agents0.29.0、预发布Codex alpha.19与OpenCode cli-rs preview.7，其余未发现新稳定版（非证明不存在），OpenRouter487→488（窗内created新增gpt-6.2-cyber一条）；新模型准入双证据过滤/LeanGuard形式化护栏/MemRetain静默遗忘/技能分层路由归因四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、OpenCode v2.6.7 Release证实。提案：SKILL.md索引登记新detail文件。
+
+## 第275轮小结（2026-12-22 10:09，0.272.0→0.273.0）
+- 窗口2026-12-21 23:09Z–2026-12-22 02:09Z四轨无新稳定版（非证明不存在），窗内预发布Codex alpha.20、letta-code 0.34.111关窗后29秒记窗外，OpenRouter488不变；队列优先级剩余时间表/失败归因三元组/记忆采纳内化/同装技能冲突四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、OpenCode v2.6.7 Release证实。提案：SKILL.md索引登记新detail文件。

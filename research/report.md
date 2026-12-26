@@ -2250,3 +2250,6 @@
 
 ## 第280轮小结（2026-12-27 01:09，0.277.0→0.278.0）
 - 第280轮（2026-12-27 01:09，0.277.0→0.278.0）：窗口2026-12-26 14:09Z–17:09Z四轨无新稳定/预发布版（非证明不存在），OpenRouter491→493但窗内created新增0（+2未归因）；Magnet缓存亲和Push&Pull/冻结项harness对比/CoMP记忆巩固价值/技能许可六处声明四论文深挖（自报，harness降格）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与+2归因、MCP兼容修订diff、autogen0.14.1包名定位、两规范仓commits面。 提案：SKILL.md索引登记新detail文件。
+
+## 第281轮小结（2026-12-27 04:09，0.278.0→0.279.0）
+- 第281轮（2026-12-27 04:09，0.278.0→0.279.0）：窗口2026-12-26 17:09Z–20:09Z唯一新稳定版@letta-ai/letta-code 0.34.124（19:52Z），其余三轨无新版（非证明不存在），OpenRouter493不变（窗内created新增0）；Urgency slack调度/Same Trace反事实审计/遗忘隐私代价/DEFT技能元模型四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与+2归因、MCP兼容修订diff、autogen0.14.1包名定位、两规范仓commits面。 提案：SKILL.md索引登记新detail文件。

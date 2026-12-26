@@ -2235,3 +2235,6 @@
 
 ## 第275轮小结（2026-12-22 10:09，0.272.0→0.273.0）
 - 窗口2026-12-21 23:09Z–2026-12-22 02:09Z四轨无新稳定版（非证明不存在），窗内预发布Codex alpha.20、letta-code 0.34.111关窗后29秒记窗外，OpenRouter488不变；队列优先级剩余时间表/失败归因三元组/记忆采纳内化/同装技能冲突四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：LiteLLM1.115.0转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、OpenCode v2.6.7 Release证实。提案：SKILL.md索引登记新detail文件。
+
+## 第276轮小结（2026-12-26 13:09，0.273.0→0.274.0）
+- 窗口2026-12-22 02:09Z–2026-12-26 05:09Z（距275轮四日）窗内多项新版：LiteLLM 1.115.0转正→1.115.1、vLLM 0.36.0、claude-agent-sdk 0.2.205、openai-agents 0.30.0、langgraph 1.3.6、letta-code 0.34.122、Codex 0.180.0、Claude Code 2.1.358、OpenCode v2.6.7已发Release，OpenRouter 488→491（窗内created+3）；认知嵌入路由/harness递归自改进/版本感知记忆检索/技能发布前安全扫描四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。剩余缺口：Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。提案：SKILL.md索引登记新detail文件。

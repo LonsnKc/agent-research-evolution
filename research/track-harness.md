@@ -1957,3 +1957,6 @@
 
 ## 2026-12-27 16:09 第285轮
 - Harness：letta-code 0.34.125窗内新稳定版、Codex alpha.27窗内预发布，3DGameAgentBench需求生命周期验收；缺口Agents SDK 1.0、letta-code changelog、judge金标。（见refined/20261227-1609/delta.md）
+
+## 2026-12-27 19:09 第286轮
+- Harness：Codex alpha.28/.29窗内预发布，TraceCraft不变量质控与步级掩码；缺口Agents SDK 1.0、质控误杀率。（见refined/20261227-1909/delta.md）

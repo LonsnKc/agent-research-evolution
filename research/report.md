@@ -2265,3 +2265,6 @@
 
 ## 第285轮小结（2026-12-27 16:09，0.282.0→0.283.0）
 - 第285轮（2026-12-27 16:09，0.282.0→0.283.0）：窗口2026-12-27 05:09Z–08:09Z窗内新稳定版letta-code 0.34.125、预发布Codex alpha.27（alpha.28窗外），其余无新版（非证明不存在），OpenRouter495→496（窗内created新增0，+1未归因）；MonoKV统一KV池/3DGameAgentBench需求生命周期验收/重排送达与方向选择分离/Skill-CoE对比引导技能进化四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与+1归因、MCP兼容修订diff、letta-code 0.34.125 changelog。 提案：SKILL.md索引登记新detail文件。
+
+## 第286轮小结（2026-12-27 19:09，0.283.0→0.284.0）
+- 第286轮（2026-12-27 19:09，0.283.0→0.284.0）：窗口2026-12-27 08:09Z–11:09Z窗内新版仅预发布Codex alpha.28/.29，其余无新版（非证明不存在），OpenRouter496不变（窗内created新增0）；Portix渐进KV迁移/TraceCraft轨迹合成质控/局部漂移记忆适用边界/Skill2Env技能编译RL环境四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。

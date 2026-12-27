@@ -1975,3 +1975,6 @@
 
 ## 2026-12-27 10:09 第283轮
 - 路由：无新版、OpenRouter两查495（窗内created新增0，差值未归因），Handoff/CROSS KV迁移计划；缺口LiteLLM1.116转正、OpenRouter计数口径与归因、规划成本。（见refined/20261227-1009/delta.md）
+
+## 2026-12-27 13:09 第284轮
+- 路由：无新版、OpenRouter495不变，DemandKV分层KV；缺口LiteLLM1.116转正、OpenRouter计数口径、DemandKV原文逐表。（见refined/20261227-1309/delta.md）

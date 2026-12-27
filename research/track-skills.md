@@ -1950,3 +1950,6 @@
 
 ## 2026-12-27 10:09 第283轮
 - 技能：Codex alpha.24窗内预发布，Lambda Meta Genesis三决策治理；缺口name-only命中率、复用定量评估、SkillWeave补读。（见refined/20261227-1009/delta.md）
+
+## 2026-12-27 13:09 第284轮
+- 技能：Codex alpha.25/.26窗内预发布，SkillWeave反馈三分流补读；缺口name-only命中率、原文逐表、关键对照。（见refined/20261227-1309/delta.md）

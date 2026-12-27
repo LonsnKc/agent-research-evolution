@@ -1951,3 +1951,6 @@
 
 ## 2026-12-27 10:09 第283轮
 - Harness：无新稳定版、Codex alpha.24窗内预发布，跨载体组合攻击；缺口Agents SDK 1.0、跨harness复现、组合防御。（见refined/20261227-1009/delta.md）
+
+## 2026-12-27 13:09 第284轮
+- Harness：无新稳定版、Codex alpha.25/.26窗内预发布，PEB生产回放判分；缺口Agents SDK 1.0、独立复现、harm权重。（见refined/20261227-1309/delta.md）

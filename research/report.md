@@ -2259,3 +2259,6 @@
 
 ## 第283轮小结（2026-12-27 10:09，0.280.0→0.281.0）
 - 第283轮（2026-12-27 10:09，0.280.0→0.281.0）：窗口2026-12-26 23:09Z–2026-12-27 02:09Z无新稳定版，唯一新上传Codex alpha 0.181.0-alpha.24预发布（01:17Z），OpenRouter两查495（窗内created新增0，差值未归因）；Handoff/CROSS KV迁移计划/跨载体组合攻击/CoMATE证据锚定巩固/Lambda Meta Genesis三决策治理四论文深挖（自报，LMG只测问答），Mem0 2.x删除口径一手修正（ADD-only指抽取非禁删、历史表留原文）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与归因、MCP兼容修订diff、autogen0.14.1包名定位、两规范仓commits面、npm mem0ai日期复核、SkillWeave补读。 提案：SKILL.md索引登记新detail文件。
+
+## 第284轮小结（2026-12-27 13:09，0.281.0→0.282.0）
+- 第284轮（2026-12-27 13:09，0.281.0→0.282.0）：窗口2026-12-27 02:09Z–05:09Z无新稳定版，窗内新上传Codex alpha.25/.26预发布，OpenRouter495不变（窗内created新增0）；DemandKV分层KV/PEB生产回放判分/TAGGRAPH保原文标签检索/SkillWeave反馈三分流四论文深挖（自报，DemandKV部分二手、SkillWeave审稿转述），npm mem0ai 3.3.1日期订正为2026-09-25。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、DemandKV原文逐表、SkillWeave原文逐表。 提案：SKILL.md索引登记新detail文件。

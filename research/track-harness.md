@@ -1954,3 +1954,6 @@
 
 ## 2026-12-27 13:09 第284轮
 - Harness：无新稳定版、Codex alpha.25/.26窗内预发布，PEB生产回放判分；缺口Agents SDK 1.0、独立复现、harm权重。（见refined/20261227-1309/delta.md）
+
+## 2026-12-27 16:09 第285轮
+- Harness：letta-code 0.34.125窗内新稳定版、Codex alpha.27窗内预发布，3DGameAgentBench需求生命周期验收；缺口Agents SDK 1.0、letta-code changelog、judge金标。（见refined/20261227-1609/delta.md）

@@ -1978,3 +1978,6 @@
 
 ## 2026-12-27 13:09 第284轮
 - 路由：无新版、OpenRouter495不变，DemandKV分层KV；缺口LiteLLM1.116转正、OpenRouter计数口径、DemandKV原文逐表。（见refined/20261227-1309/delta.md）
+
+## 2026-12-27 16:09 第285轮
+- 路由：无新版、OpenRouter496（窗内created新增0，+1未归因），MonoKV统一KV池与偏斜护栏亲和；缺口LiteLLM1.116转正、OpenRouter计数口径与+1归因、通用集群迁移。（见refined/20261227-1609/delta.md）

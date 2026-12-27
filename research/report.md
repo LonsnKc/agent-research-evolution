@@ -2262,3 +2262,6 @@
 
 ## 第284轮小结（2026-12-27 13:09，0.281.0→0.282.0）
 - 第284轮（2026-12-27 13:09，0.281.0→0.282.0）：窗口2026-12-27 02:09Z–05:09Z无新稳定版，窗内新上传Codex alpha.25/.26预发布，OpenRouter495不变（窗内created新增0）；DemandKV分层KV/PEB生产回放判分/TAGGRAPH保原文标签检索/SkillWeave反馈三分流四论文深挖（自报，DemandKV部分二手、SkillWeave审稿转述），npm mem0ai 3.3.1日期订正为2026-09-25。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、DemandKV原文逐表、SkillWeave原文逐表。 提案：SKILL.md索引登记新detail文件。
+
+## 第285轮小结（2026-12-27 16:09，0.282.0→0.283.0）
+- 第285轮（2026-12-27 16:09，0.282.0→0.283.0）：窗口2026-12-27 05:09Z–08:09Z窗内新稳定版letta-code 0.34.125、预发布Codex alpha.27（alpha.28窗外），其余无新版（非证明不存在），OpenRouter495→496（窗内created新增0，+1未归因）；MonoKV统一KV池/3DGameAgentBench需求生命周期验收/重排送达与方向选择分离/Skill-CoE对比引导技能进化四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径与+1归因、MCP兼容修订diff、letta-code 0.34.125 changelog。 提案：SKILL.md索引登记新detail文件。

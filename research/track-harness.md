@@ -1945,3 +1945,6 @@
 
 ## 2026-12-26 19:09 第278轮
 - Harness：letta-code 0.34.123窗内新稳定版，类型化效应注入测试；缺口Agents SDK 1.0、金额维度关系。（见refined/20261226-1909/delta.md）
+
+## 2026-12-27 07:09 第282轮
+- Harness：crewai 1.15.55窗内新稳定版，RSI-Galaxy逐任务进化harness；缺口Agents SDK 1.0、crewai changelog、内化分臂明细。（见refined/20261227-0709/delta.md）

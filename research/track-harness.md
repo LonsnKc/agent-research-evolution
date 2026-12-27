@@ -1960,3 +1960,6 @@
 
 ## 2026-12-27 19:09 第286轮
 - Harness：Codex alpha.28/.29窗内预发布，TraceCraft不变量质控与步级掩码；缺口Agents SDK 1.0、质控误杀率。（见refined/20261227-1909/delta.md）
+
+## 2026-12-27 22:09 第287轮
+- Harness：无新版（Codex alpha.29窗前），RHE行为量规作自进化中间接口；缺口Agents SDK 1.0、量规去重与安全门控。（见refined/20261227-2209/delta.md）

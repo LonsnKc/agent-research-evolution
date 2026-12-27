@@ -1984,3 +1984,6 @@
 
 ## 2026-12-27 19:09 第286轮
 - 路由：无新版、OpenRouter496不变，Portix渐进KV迁移与TiDEX稳定性过滤；缺口LiteLLM1.116转正、OpenRouter计数口径、代码公开。（见refined/20261227-1909/delta.md）
+
+## 2026-12-27 22:09 第287轮
+- 路由：无新版、OpenRouter496不变，RackRelay多模型目录放置与引擎迁移抢占；缺口LiteLLM1.116转正、OpenRouter计数口径、代码公开。（见refined/20261227-2209/delta.md）

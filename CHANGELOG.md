@@ -4,6 +4,11 @@ All published updates to this repository, newest first. One entry per maintenanc
 
 本仓库全部发表更新，最新在前。每个维护轮次一条；调研轮次以其水位窗口标注日期。
 
+## 2026-12-27 — Round 287: no new release found across the four tracks in the window, OpenRouter 496 unchanged, 16 increments / 第 287 轮：四轨均无窗内新版，OpenRouter 496 不变，四轨 16 条增量
+
+- Round 287 (2026-12-27 22:09, window 2026-12-27 19:09 → 22:09; skill references 0.284.0 → 0.285.0). Cross-track: no new release was found across the four tracks in the window (Codex alpha.29 was a pre-window prerelease; not proof none exists), OpenRouter 496 unchanged with no new created entries in the window; four papers deep-dived (RackRelay multi-model catalog placement and migration, RHE behaviour-rubric self-evolution, BeliefGraph write-time cross-topic conflict contract adjudication, SCALE skill-policy co-evolution; self-reported); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.116 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP compatibility revision diff.
+- 第 287 轮（2026-12-27 22:09，窗口 2026-12-27 19:09 → 22:09；技能参考 0.284.0 → 0.285.0）。跨轨：四轨均无窗内新版（Codex alpha.29 为窗前预发布，非证明不存在），OpenRouter 496 不变、窗内 created 新增 0；RackRelay 多模型目录放置迁移、RHE 行为量规自进化、BeliefGraph 写时跨主题冲突契约裁决、SCALE 技能策略共同进化四论文深挖（自报）；16 条增量落入四轨。自验 4 通过 / 12 暂定。剩余缺口：LiteLLM 1.116 转正、Agents SDK 1.0、name-only 命中率、OpenRouter 计数口径、MCP 兼容修订 diff。
+
 ## 2026-12-27 — Round 286: only new releases Codex alpha.28/.29 prereleases in the window, OpenRouter 496 unchanged, 16 increments / 第 286 轮：窗内新版仅预发布 Codex alpha.28/.29，OpenRouter 496 不变，四轨 16 条增量
 
 - Round 286 (2026-12-27 19:09, window 2026-12-27 16:09 → 19:09; skill references 0.283.0 → 0.284.0). Cross-track: the only new releases in the window were the Codex alpha.28/.29 prereleases, no other new release found (not proof none exists), OpenRouter 496 unchanged with no new created entries in the window; four papers deep-dived (Portix progressive KV migration, TraceCraft trajectory-synthesis quality control, local-drift memory applicability boundaries, Skill2Env skill-compiled RL environments; self-reported); 16 increments landed across the four tracks. Self-verification 4 pass / 12 provisional. Remaining gaps: LiteLLM 1.116 promotion, Agents SDK 1.0, name-only hit rate, OpenRouter counting basis, MCP compatibility revision diff.

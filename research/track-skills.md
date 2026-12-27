@@ -1959,3 +1959,6 @@
 
 ## 2026-12-27 19:09 第286轮
 - 技能：Codex alpha.28/.29窗内预发布，Skill2Env技能编译环境与双奖励分离；缺口name-only命中率、公开版复现。（见refined/20261227-1909/delta.md）
+
+## 2026-12-27 22:09 第287轮
+- 技能：无新版（Codex alpha.29窗前），SCALE技能策略共同进化与即时lift错位；缺口name-only命中率、文件型技能lift实测。（见refined/20261227-2209/delta.md）

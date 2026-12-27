@@ -1972,3 +1972,6 @@
 
 ## 2026-12-27 07:09 第282轮
 - 路由：无新版、OpenRouter493/494（窗内created新增0，+1未归因），RampMeter KV亚稳准入；缺口LiteLLM1.116转正、OpenRouter计数口径与归因、profile漂移。（见refined/20261227-0709/delta.md）
+
+## 2026-12-27 10:09 第283轮
+- 路由：无新版、OpenRouter两查495（窗内created新增0，差值未归因），Handoff/CROSS KV迁移计划；缺口LiteLLM1.116转正、OpenRouter计数口径与归因、规划成本。（见refined/20261227-1009/delta.md）

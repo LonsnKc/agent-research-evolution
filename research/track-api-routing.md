@@ -1987,3 +1987,6 @@
 
 ## 2026-12-27 22:09 第287轮
 - 路由：无新版、OpenRouter496不变，RackRelay多模型目录放置与引擎迁移抢占；缺口LiteLLM1.116转正、OpenRouter计数口径、代码公开。（见refined/20261227-2209/delta.md）
+
+## 2026-12-28 01:09 第288轮
+- 路由：无新版、OpenRouter496不变，Rivus远程CPU KV逐层流式与负载均衡吸收亲和；缺口LiteLLM1.116转正、OpenRouter计数口径、代码复现。（见refined/20261228-0109/delta.md）

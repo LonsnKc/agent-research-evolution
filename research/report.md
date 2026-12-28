@@ -2292,3 +2292,6 @@
 
 ## 第294轮小结（2026-12-28 19:09，0.291.0→0.292.0）
 - 第294轮（2026-12-28 19:09，0.291.0→0.292.0）：窗口2026-12-28 08:09Z–11:09Z四轨均无窗内新稳定/预发布版（letta-code 0.34.127、Codex alpha.33、crewai dev均窗前，非证明不存在），OpenRouter496不变（窗内created新增0，主轮curl亲查）；Short Prompts亚稳前缀缓存短prompt低负载边界/CreditBench反事实信用真值与judge结果倒读/Same Stale Fact过期事实载体投递层/OS意图能力技能安全四论文深挖（自报，技能篇为vision无实证）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、CreditBench工具仓、过期载体权威位置分离、OS能力原型。 提案：SKILL.md索引登记新detail文件。
+
+## 第295轮小结（2026-12-28 22:09，0.292.0→0.293.0）
+- 第295轮（2026-12-28 22:09，0.292.0→0.293.0）：窗口2026-12-28 11:09Z–14:09Z四轨均未见窗内新稳定版（Codex alpha.33、letta-code0.34.127均窗前，非证明不存在），OpenRouter496→491（窗内created新增0、最新不变，主轮curl亲查，少5原因未核）；Perry KV恢复三停滞跨CPU/DMA/SM协调/AuditTraceBench按claim选证据披露上限/Memory in the Last Place末位记忆预付损失账户/Decompile to Learn轨迹蒸馏技能四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径（496→491成因）、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。

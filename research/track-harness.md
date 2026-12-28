@@ -1966,3 +1966,9 @@
 
 ## 2026-12-28 01:09 第288轮
 - Harness：窗内预发布Codex alpha.30/.31（渠道时滞），RAS阶段门瓶颈诊断与筛选确认分离；缺口Agents SDK 1.0、真实实验室迁移。（见refined/20261228-0109/delta.md）
+
+## 2026-12-28 04:09 第289轮（290轮补记）
+- Harness：窗内预发布Codex alpha.31/alpha.32（渠道时滞），REPLAIER隔离追踪组合成本；缺口Agents SDK 1.0、拦截策略对抗。（见refined/20261228-0409/delta.md）
+
+## 2026-12-28 07:09 第290轮
+- Harness：窗内新稳定版crewai 1.15.56、Codex alpha.32 npm同步，ROCK生产沙箱刻画与限速全成；缺口Agents SDK 1.0、crewai changelog、trace复算。（见refined/20261228-0709/delta.md）

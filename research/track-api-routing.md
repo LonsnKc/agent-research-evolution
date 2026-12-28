@@ -1990,3 +1990,9 @@
 
 ## 2026-12-28 01:09 第288轮
 - 路由：无新版、OpenRouter496不变，Rivus远程CPU KV逐层流式与负载均衡吸收亲和；缺口LiteLLM1.116转正、OpenRouter计数口径、代码复现。（见refined/20261228-0109/delta.md）
+
+## 2026-12-28 04:09 第289轮（290轮补记）
+- 路由：无新版、OpenRouter496不变，CanonKV字节稳定性与residency配套；缺口LiteLLM1.116转正、OpenRouter计数口径、发布版GPU实测。（见refined/20261228-0409/delta.md）
+
+## 2026-12-28 07:09 第290轮
+- 路由：无新版、OpenRouter496不变，SluiceKV传输丢弃与用前逐出拆分；缺口LiteLLM1.116转正、OpenRouter计数口径、NVMe下门控。（见refined/20261228-0709/delta.md）

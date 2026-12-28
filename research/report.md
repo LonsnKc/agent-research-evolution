@@ -2286,3 +2286,6 @@
 
 ## 第292轮小结（2026-12-28 13:09，0.289.0→0.290.0）
 - 第292轮（2026-12-28 13:09，0.289.0→0.290.0）：窗口2026-12-28 02:09Z–05:09Z四轨均无新稳定版（letta-code 0.34.126窗前约22分钟、@opencode/cli窗内仅dev版），OpenRouter496不变（窗内created新增0）；Sluice主机内存NUMA放置与方向仲裁/Waiting for Gödel固定target测editor advantage/AdaMem候选池内学习组合与顺序/See2Work定制技能与产物交付分离四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。
+
+## 第293轮小结（2026-12-28 16:09，0.290.0→0.291.0）
+- 第293轮（2026-12-28 16:09，0.290.0→0.291.0）：窗口2026-12-28 05:09Z–08:09Z窗内新稳定版letta-code 0.34.127、预发布crewai dev与Codex alpha.33，其余无新版（非证明不存在），OpenRouter496不变（窗内created新增0）；TokenBox第三复用点vision tokens分池与取vs重算/Where Does the Error Live三层评估与仪器稳定性/ProvMem记忆线索非授权与精确grant/BenchSage技能蒸馏三轨与双检查环四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.127 changelog。 提案：SKILL.md索引登记新detail文件。

@@ -2002,3 +2002,6 @@
 
 ## 2026-12-28 13:09 第292轮
 - 路由：无新版、OpenRouter496不变，Sluice主机内存NUMA放置与方向仲裁；缺口LiteLLM1.116转正、真实TurboBus对照。（见refined/20261228-1309/delta.md）
+
+## 2026-12-28 16:09 第293轮
+- 路由：无新版、OpenRouter496不变，TokenBox第三复用点vision tokens分池与取vs重算；缺口LiteLLM1.116转正、文本等价小表示、现行引擎复测。（见refined/20261228-1609/delta.md）

@@ -2298,3 +2298,6 @@
 
 ## 第296轮小结（2026-12-29 01:09，0.293.0→0.294.0）
 - 第296轮（2026-12-29 01:09，0.293.0→0.294.0）：窗口2026-12-28 14:09Z–17:09Z四轨均未见窗内新稳定版（Codex alpha.33、letta-code0.34.127均窗前，非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；TraCT CXL共享KV去网络跳/SandWeaver交互验证双调度域/SOLM零LLM建构弱链接防聚合稀释/SEMIA v2散文政策编译SDL确定性判定四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。
+
+## 第297轮小结（2026-12-29 04:09，0.294.0→0.295.0）
+- 第297轮（2026-12-29 04:09，0.294.0→0.295.0）：窗口2026-12-28 17:09Z–20:09Z窗内新版仅预发布Codex alpha.34，其余四轨未见新稳定版（非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；RSI-Scale准入路由角色联合策略代码进化/Multivac-RSI统一循环与门/Token Budget候选池重排四段记分/SkillLifeBench技能生命周期三版一致四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。

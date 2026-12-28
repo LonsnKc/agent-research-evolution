@@ -2005,3 +2005,6 @@
 
 ## 2026-12-28 16:09 第293轮
 - 路由：无新版、OpenRouter496不变，TokenBox第三复用点vision tokens分池与取vs重算；缺口LiteLLM1.116转正、文本等价小表示、现行引擎复测。（见refined/20261228-1609/delta.md）
+
+## 2026-12-28 19:09 第294轮
+- 路由：窗内无新版、OpenRouter496不变+Short Prompts亚稳缓存深挖（见refined/20261228-1909/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。

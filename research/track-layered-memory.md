@@ -1964,3 +1964,6 @@
 
 ## 2026-12-28 16:09 第293轮
 - 记忆：letta-code 0.34.127非记忆机制，ProvMem记忆线索非授权与精确grant；缺口真实个人记忆、确认负担、纯回忆误阻断。（见refined/20261228-1609/delta.md）
+
+## 2026-12-28 19:09 第294轮
+- 记忆：窗内无新版+Same Stale Fact载体深挖（见refined/20261228-1909/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。

@@ -1981,3 +1981,6 @@
 
 ## 2026-12-28 16:09 第293轮
 - Harness：窗内新稳定版letta-code 0.34.127、预发布crewai dev/Codex alpha.33，Where Does the Error Live三层评估与仪器稳定性；缺口Agents SDK 1.0、无锚定对照、人工裁定。（见refined/20261228-1609/delta.md）
+
+## 2026-12-28 19:09 第294轮
+- Harness：窗内无新版+CreditBench反事实信用深挖（见refined/20261228-1909/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。

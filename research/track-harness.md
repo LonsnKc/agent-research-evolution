@@ -1972,3 +1972,6 @@
 
 ## 2026-12-28 07:09 第290轮
 - Harness：窗内新稳定版crewai 1.15.56、Codex alpha.32 npm同步，ROCK生产沙箱刻画与限速全成；缺口Agents SDK 1.0、crewai changelog、trace复算。（见refined/20261228-0709/delta.md）
+
+## 2026-12-28 10:09 第291轮
+- Harness：窗内新稳定版letta-code 0.34.126，OneCritic双沙箱自进化评审；缺口Agents SDK 1.0、全新留出泛化。（见refined/20261228-1009/delta.md）

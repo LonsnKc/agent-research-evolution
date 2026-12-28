@@ -2280,3 +2280,6 @@
 
 ## 第290轮小结（2026-12-28 07:09，0.287.0→0.288.0）
 - 第290轮（2026-12-28 07:09，0.287.0→0.288.0）：窗口2026-12-27 20:09Z–23:09Z窗内新稳定版crewai 1.15.56、预发布Codex alpha.32完成GitHub→npm同步（其余检索未见新版，非证明不存在），OpenRouter496不变（窗内created新增0）；SluiceKV传输丢弃与用前逐出拆分/ROCK生产沙箱刻画与限速全成/Auth2State默认摄入授权损失与到期隐藏级联/KDA简洁文件型技能消融与全量手册反例四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、crewai 1.15.56 changelog。 提案：SKILL.md索引登记新detail文件。
+
+## 第291轮小结（2026-12-28 10:09，0.288.0→0.289.0）
+- 第291轮（2026-12-28 10:09，0.288.0→0.289.0）：窗口2026-12-27 23:09Z–2026-12-28 02:09Z窗内新稳定版仅letta-code 0.34.126（Codex reasoning兼容修复），其余无新版（非证明不存在），OpenRouter496不变（窗内created新增0）；MIA模型Hint顾问KV调度/OneCritic自进化评审harness双沙箱/SQCAD持续授权与临时暴露分离/med-e1插件整包checkpoint进化四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.126 changelog。 提案：SKILL.md索引登记新detail文件。

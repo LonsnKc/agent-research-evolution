@@ -1996,3 +1996,6 @@
 
 ## 2026-12-28 07:09 第290轮
 - 路由：无新版、OpenRouter496不变，SluiceKV传输丢弃与用前逐出拆分；缺口LiteLLM1.116转正、OpenRouter计数口径、NVMe下门控。（见refined/20261228-0709/delta.md）
+
+## 2026-12-28 10:09 第291轮
+- 路由：无新版、OpenRouter496不变，MIA模型Hint顾问KV调度；缺口LiteLLM1.116转正、Hint覆盖率。（见refined/20261228-1009/delta.md）

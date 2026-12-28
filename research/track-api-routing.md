@@ -1999,3 +1999,6 @@
 
 ## 2026-12-28 10:09 第291轮
 - 路由：无新版、OpenRouter496不变，MIA模型Hint顾问KV调度；缺口LiteLLM1.116转正、Hint覆盖率。（见refined/20261228-1009/delta.md）
+
+## 2026-12-28 13:09 第292轮
+- 路由：无新版、OpenRouter496不变，Sluice主机内存NUMA放置与方向仲裁；缺口LiteLLM1.116转正、真实TurboBus对照。（见refined/20261228-1309/delta.md）

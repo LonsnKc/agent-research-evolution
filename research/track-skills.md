@@ -2008,3 +2008,7 @@
 ## 第302轮（2026-12-29 19:09）
 - 第302轮（2026-12-29 19:09，0.299.0→0.300.0）：窗口2026-12-29 08:09Z–11:09Z窗内新版：OpenCode v2.7.0（08:51Z，Code Mode内fetch调白名单API、移除独立webfetch工具、磁盘/MCP技能先于外部插件加载）与MCP Registry v1.8.49–v1.8.52连发四版（审核管线preview迭代）；路由/记忆轨检索未见新稳定/预发布版（非证明不存在），OpenRouter491不变（最新moonshotai/kimi-k3.2-flash，主轮curl亲查）；Layer-first Prefix KV Cache/EnterpriseSim事务型可靠性gym/SPECTRA指针证据编译/DexHarness harness学习四论文深挖（作者自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、OpenCode v2.7.0 webfetch移除迁移影响、MCP Registry审核preview转正式、SPECTRA全文准确率。 提案：SKILL.md索引登记新detail文件。
 - 剩余未核实缺口：论文自报数字待独立复现；窗内无新版为检索未见、非证明不存在。
+
+## 第303轮（2026-12-29 22:09）
+- 第303轮（2026-12-29 22:09，0.300.0→0.301.0）：窗口2026-12-29 11:09Z–14:09Z窗内新版：letta-code 0.34.129（约12:11Z，时刻近似，修复提供商流式超时后listener重放轮次，非记忆机制变更）与Bifrost企业版标签ent-v2.10.0-base疑似落窗（约12时许，精确时刻未取得、约数推断）；其余四轨检索未见新稳定/预发布版（非证明不存在），OpenRouter491不变（最新moonshotai/kimi-k3.2-flash，主轮curl亲查，窗内created新增0）；MoE智能体slice感知服务/Harness-Bench模型×harness配置评估/AttriMem token级归因记忆构建/技能规则递归自改进验证集选版四论文深挖（作者自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Bifrost ent标签精确时刻、MCP Registry最新版口径复核、vercel skills v1.13.0冲突复核、AttriMem v4数字复核。 提案：SKILL.md索引登记新detail文件。
+- 剩余未核实缺口：论文自报数字待独立复现；窗内无新版为检索未见、非证明不存在；Bifrost ent标签/letta时刻近似、MCP Registry与vercel skills口径待一手复核。

@@ -2029,3 +2029,7 @@
 
 ## 2026-12-29 16:09 第301轮
 - 路由：窗内无新版、OpenRouter491不变+KVBits深挖（见refined/20261229-1609/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.128 changelog、DeltaChannel prune触发与删除范围。
+
+## 第302轮（2026-12-29 19:09）
+- 第302轮（2026-12-29 19:09，0.299.0→0.300.0）：窗口2026-12-29 08:09Z–11:09Z窗内新版：OpenCode v2.7.0（08:51Z，Code Mode内fetch调白名单API、移除独立webfetch工具、磁盘/MCP技能先于外部插件加载）与MCP Registry v1.8.49–v1.8.52连发四版（审核管线preview迭代）；路由/记忆轨检索未见新稳定/预发布版（非证明不存在），OpenRouter491不变（最新moonshotai/kimi-k3.2-flash，主轮curl亲查）；Layer-first Prefix KV Cache/EnterpriseSim事务型可靠性gym/SPECTRA指针证据编译/DexHarness harness学习四论文深挖（作者自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、OpenCode v2.7.0 webfetch移除迁移影响、MCP Registry审核preview转正式、SPECTRA全文准确率。 提案：SKILL.md索引登记新detail文件。
+- 剩余未核实缺口：论文自报数字待独立复现；窗内无新版为检索未见、非证明不存在。

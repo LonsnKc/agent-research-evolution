@@ -2304,3 +2304,6 @@
 
 ## 第298轮小结（2026-12-29 07:09，0.295.0→0.296.0）
 - 第298轮（2026-12-29 07:09，0.295.0→0.296.0）：窗口2026-12-28 20:09Z–23:09Z四轨均检索未见窗内新稳定/预发布版（Bifrost新版窗前约34分钟、Codex alpha.34窗前约2小时，非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；Atrium交接即存储单副本KV全池/VAgentX覆盖率与静默故障验收/MemDelta改什么与写多强解耦/SkillLens版本用例轨迹证据链四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。
+
+## 第299轮小结（2026-12-29 10:09，0.296.0→0.297.0）
+- 第299轮（2026-12-29 10:09，0.296.0→0.297.0）：窗口2026-12-28 23:09Z–2026-12-29 02:09Z四轨均检索未见窗内新稳定/预发布版（Bifrost/Codex alpha.34均窗前，非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；MemStretch准入时机与就绪回填/Sandswap算力磁盘解耦tinyVM池/BEMULA配对对照遗忘验收/Skill Issue冻结base配对增益四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。

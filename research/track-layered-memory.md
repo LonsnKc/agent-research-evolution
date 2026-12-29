@@ -1979,3 +1979,6 @@
 
 ## 2026-12-29 07:09 第298轮
 - 记忆：窗内无新版+MemDelta深挖（见refined/20261229-0709/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。
+
+## 2026-12-29 10:09 第299轮
+- 记忆：窗内无新版+BEMULA深挖（见refined/20261229-1009/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。

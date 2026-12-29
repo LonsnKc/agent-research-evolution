@@ -1990,3 +1990,9 @@
 
 ## 2026-12-29 01:09 第296轮
 - Harness：窗内未见新版+SandWeaver深挖（见refined/20261229-0109/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。
+
+## 2026-12-29 04:09 第297轮（298轮补记）
+- Harness：窗内仅Codex alpha.34预发布+Multivac-RSI深挖（见refined/20261229-0409/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。
+
+## 2026-12-29 07:09 第298轮
+- Harness：窗内无新版+VAgentX深挖（见refined/20261229-0709/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。

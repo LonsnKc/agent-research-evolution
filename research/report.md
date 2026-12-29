@@ -2301,3 +2301,6 @@
 
 ## 第297轮小结（2026-12-29 04:09，0.294.0→0.295.0）
 - 第297轮（2026-12-29 04:09，0.294.0→0.295.0）：窗口2026-12-28 17:09Z–20:09Z窗内新版仅预发布Codex alpha.34，其余四轨未见新稳定版（非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；RSI-Scale准入路由角色联合策略代码进化/Multivac-RSI统一循环与门/Token Budget候选池重排四段记分/SkillLifeBench技能生命周期三版一致四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。
+
+## 第298轮小结（2026-12-29 07:09，0.295.0→0.296.0）
+- 第298轮（2026-12-29 07:09，0.295.0→0.296.0）：窗口2026-12-28 20:09Z–23:09Z四轨均检索未见窗内新稳定/预发布版（Bifrost新版窗前约34分钟、Codex alpha.34窗前约2小时，非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；Atrium交接即存储单副本KV全池/VAgentX覆盖率与静默故障验收/MemDelta改什么与写多强解耦/SkillLens版本用例轨迹证据链四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff。 提案：SKILL.md索引登记新detail文件。

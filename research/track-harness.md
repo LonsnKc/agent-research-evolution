@@ -2002,3 +2002,6 @@
 
 ## 2026-12-29 13:09 第300轮
 - Harness：窗内新稳定版letta-code 0.34.128+AgentENV深挖（见refined/20261229-1309/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.128 changelog。
+
+## 2026-12-29 16:09 第301轮
+- Harness：窗内新稳定版langgraph-checkpoint-postgres 3.3.1+HawthorneBench深挖（见refined/20261229-1609/delta.md）；剩余缺口：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.128 changelog、DeltaChannel prune触发与删除范围。

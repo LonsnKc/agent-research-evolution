@@ -2310,3 +2310,6 @@
 
 ## 第300轮小结（2026-12-29 13:09，0.297.0→0.298.0）
 - 第300轮（2026-12-29 13:09，0.297.0→0.298.0）：窗口2026-12-29 02:09Z–05:09Z窗内唯一新稳定版letta-code 0.34.128（04:48Z），其余四轨检索未见新稳定/预发布版（非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；SLA-UCB向量SLA认证门控/AgentENV状态弹性沙箱/SMASH执行超图记忆/SkillSlicer技能安全切片四论文深挖（自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.128 changelog。 提案：SKILL.md索引登记新detail文件。
+
+## 第301轮小结（2026-12-29 16:09，0.298.0→0.299.0）
+- 第301轮（2026-12-29 16:09，0.298.0→0.299.0）：窗口2026-12-29 05:09Z–08:09Z窗内唯一新稳定版langgraph-checkpoint-postgres 3.3.1（05:17Z，DeltaChannel thread prune），letta-code 0.34.128窗前约21分钟不计本窗，其余四轨检索未见新稳定/预发布版（非证明不存在），OpenRouter491不变（窗内created新增0，主轮curl亲查）；KVBits跨层共享2KB码零物化注意力/HawthorneBench评估线索行为言语分离/MEMFORGET五类遗忘双层验收/OpenSauce平台无关技能与环境MCP分离四论文深挖（自报，技能篇由主轮补做）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、letta-code 0.34.128 changelog、DeltaChannel prune触发与删除范围。 提案：SKILL.md索引登记新detail文件。

@@ -2021,3 +2021,7 @@
 ## 第307轮（2026-12-30 10:09）
 - 第307轮（2026-12-30 10:09，0.304.0→0.305.0）：窗口2026-12-29 23:09Z–2026-12-30 02:09Z窗内新版四件——LiteLLM v1.116.0（23:57:19Z转正，另LTS v1.108.36于01:20:31Z）、MCP Registry v1.8.58（23:16:23Z）与v1.8.59（00:14:17Z，登录钉死最终HTTPS URL不跟随重定向、自托管先升server副本配MCP_REGISTRY_DOMAIN_AUTH_URL再升CLI）、letta-code 0.34.130（npm 23:59:05Z，GitHub侧时刻未一手核实）；技能轨检索未见窗内新版，OpenRouter491不变（最新moonshotai/kimi-k3.2-flash，主轮curl亲查，窗内created新增0）；千级候选检索→重排→小模型多标签路由/结果等价≠路线等价的重复噪声校准/记忆评估计入建记忆token可反转结论/技能条件分支路径定向测试四论文深挖（作者自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.116后续、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、MCP Registry审核preview转正式、letta-code 0.34.130 GitHub时刻补核。提案：SKILL.md索引登记新detail文件。PRACTICAL.md待修正为空。
 - 剩余未核实缺口：论文自报数字待独立复现；窗内无新版为检索未见、非证明不存在；letta-code 0.34.130 GitHub侧时刻待补核。
+
+## 第309轮（2026-12-30 16:09）
+- 第309轮（2026-12-30 16:09，0.306.0→0.307.0）：窗口2026-12-30 05:09Z–08:09Z四轨均检索未见窗内新版（非证明不存在）——LiteLLM仍v1.117.0-rc.1（02:16:41Z窗前）、MCP Registry仍v1.8.59、letta-code仍0.34.130、技能轨六对象无新版且窗内提交未涉技能，Graphiti窗内有推送（06:43:34Z，主轮gh api亲查）但未成新版；OpenRouter491不变（最新moonshotai/kimi-k3.2-flash，主轮curl亲查，窗内created新增0）；Codex口径订正：alpha.34为rust-v0.181.0-alpha.34、与稳定rust-v0.180.0分线；大小模型协作评估报指标向量不报单数/结构化计划门与确定性分层归因/记忆模式只声明名称不声明多重性比不声明更危险/技能包变更有罪推定由配对评估与负对照裁决四论文深挖（作者自报）。16条增量落四detail，自验4通过/12暂定/0需修正/0否决（执行者自验）；SKILL.md未改，索引提案续记。指针：LiteLLM1.117转正、Agents SDK 1.0、name-only命中率、OpenRouter计数口径、MCP兼容修订diff、MCP Registry审核preview转正式、Graphiti窗内推送成版。提案：SKILL.md索引登记新detail文件。PRACTICAL.md待修正为空。
+- 剩余未核实缺口：论文自报数字待独立复现；窗内无新版为检索未见、非证明不存在；Graphiti窗内推送是否成版待下轮核。
